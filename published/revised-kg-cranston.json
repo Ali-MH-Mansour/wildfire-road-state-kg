@@ -1,0 +1,19 @@
+{
+ "observations": 486,
+ "skipped": {},
+ "triples": 7626,
+ "rule_seconds": 16.6,
+ "supersedes": 1334,
+ "validUntil": 401,
+ "lift_derived": 0,
+ "moments": 35,
+ "agree": 2688,
+ "differ": 0,
+ "examples": [],
+ "state_query_last_moment": [
+  82,
+  82
+ ],
+ "shelters": {},
+ "violations": {}
+}

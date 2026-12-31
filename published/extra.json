@@ -1,0 +1,709 @@
+{
+ "components": {
+  "none": {
+   "edge": {
+    "tp": 1392,
+    "fp": 495,
+    "fn": 726,
+    "tn": 443,
+    "precision": 0.738,
+    "recall": 0.657,
+    "specificity": 0.472,
+    "balanced_accuracy": 0.565,
+    "f1": 0.695,
+    "mcc": 0.123
+   },
+   "stretch": {
+    "tp": 225,
+    "fp": 205,
+    "fn": 66,
+    "tn": 55,
+    "precision": 0.523,
+    "recall": 0.773,
+    "specificity": 0.212,
+    "balanced_accuracy": 0.492,
+    "f1": 0.624,
+    "mcc": -0.018
+   }
+  },
+  "+direction": {
+   "edge": {
+    "tp": 1392,
+    "fp": 495,
+    "fn": 726,
+    "tn": 443,
+    "precision": 0.738,
+    "recall": 0.657,
+    "specificity": 0.472,
+    "balanced_accuracy": 0.565,
+    "f1": 0.695,
+    "mcc": 0.123
+   },
+   "stretch": {
+    "tp": 225,
+    "fp": 205,
+    "fn": 66,
+    "tn": 55,
+    "precision": 0.523,
+    "recall": 0.773,
+    "specificity": 0.212,
+    "balanced_accuracy": 0.492,
+    "f1": 0.624,
+    "mcc": -0.018
+   }
+  },
+  "+statuses": {
+   "edge": {
+    "tp": 1392,
+    "fp": 127,
+    "fn": 726,
+    "tn": 811,
+    "precision": 0.916,
+    "recall": 0.657,
+    "specificity": 0.865,
+    "balanced_accuracy": 0.761,
+    "f1": 0.765,
+    "mcc": 0.481
+   },
+   "stretch": {
+    "tp": 225,
+    "fp": 21,
+    "fn": 66,
+    "tn": 239,
+    "precision": 0.915,
+    "recall": 0.773,
+    "specificity": 0.919,
+    "balanced_accuracy": 0.846,
+    "f1": 0.838,
+    "mcc": 0.695
+   }
+  },
+  "+certainty": {
+   "edge": {
+    "tp": 1392,
+    "fp": 127,
+    "fn": 726,
+    "tn": 811,
+    "precision": 0.916,
+    "recall": 0.657,
+    "specificity": 0.865,
+    "balanced_accuracy": 0.761,
+    "f1": 0.765,
+    "mcc": 0.481
+   },
+   "stretch": {
+    "tp": 225,
+    "fp": 21,
+    "fn": 66,
+    "tn": 239,
+    "precision": 0.915,
+    "recall": 0.773,
+    "specificity": 0.919,
+    "balanced_accuracy": 0.846,
+    "f1": 0.838,
+    "mcc": 0.695
+   }
+  },
+  "+lift": {
+   "edge": {
+    "tp": 1210,
+    "fp": 4,
+    "fn": 908,
+    "tn": 934,
+    "precision": 0.997,
+    "recall": 0.571,
+    "specificity": 0.996,
+    "balanced_accuracy": 0.784,
+    "f1": 0.726,
+    "mcc": 0.534
+   },
+   "stretch": {
+    "tp": 197,
+    "fp": 2,
+    "fn": 94,
+    "tn": 258,
+    "precision": 0.99,
+    "recall": 0.677,
+    "specificity": 0.992,
+    "balanced_accuracy": 0.835,
+    "f1": 0.804,
+    "mcc": 0.696
+   }
+  },
+  "statuses+lift": {
+   "edge": {
+    "tp": 1210,
+    "fp": 0,
+    "fn": 908,
+    "tn": 938,
+    "precision": 1.0,
+    "recall": 0.571,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.786,
+    "f1": 0.727,
+    "mcc": 0.539
+   },
+   "stretch": {
+    "tp": 197,
+    "fp": 0,
+    "fn": 94,
+    "tn": 260,
+    "precision": 1.0,
+    "recall": 0.677,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.838,
+    "f1": 0.807,
+    "mcc": 0.705
+   }
+  },
+  "all": {
+   "edge": {
+    "tp": 1203,
+    "fp": 0,
+    "fn": 915,
+    "tn": 938,
+    "precision": 1.0,
+    "recall": 0.568,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.784,
+    "f1": 0.724,
+    "mcc": 0.536
+   },
+   "stretch": {
+    "tp": 197,
+    "fp": 0,
+    "fn": 94,
+    "tn": 260,
+    "precision": 1.0,
+    "recall": 0.677,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.838,
+    "f1": 0.807,
+    "mcc": 0.705
+   }
+  }
+ },
+ "reference_variants": {
+  "no lift rule": {
+   "S1": {
+    "edge": {
+     "tp": 2688,
+     "fp": 368,
+     "fn": 0,
+     "tn": 0,
+     "precision": 0.88,
+     "recall": 1.0,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.5,
+     "f1": 0.936,
+     "mcc": null
+    },
+    "stretch": {
+     "tp": 367,
+     "fp": 184,
+     "fn": 0,
+     "tn": 0,
+     "precision": 0.666,
+     "recall": 1.0,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.5,
+     "f1": 0.8,
+     "mcc": null
+    }
+   },
+   "S2": {
+    "edge": {
+     "tp": 1519,
+     "fp": 368,
+     "fn": 1169,
+     "tn": 0,
+     "precision": 0.805,
+     "recall": 0.565,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.283,
+     "f1": 0.664,
+     "mcc": -0.291
+    },
+    "stretch": {
+     "tp": 246,
+     "fp": 184,
+     "fn": 121,
+     "tn": 0,
+     "precision": 0.572,
+     "recall": 0.67,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.335,
+     "f1": 0.617,
+     "mcc": -0.376
+    }
+   },
+   "S4": {
+    "edge": {
+     "tp": 1203,
+     "fp": 0,
+     "fn": 1485,
+     "tn": 368,
+     "precision": 1.0,
+     "recall": 0.448,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.724,
+     "f1": 0.618,
+     "mcc": 0.298
+    },
+    "stretch": {
+     "tp": 197,
+     "fp": 0,
+     "fn": 170,
+     "tn": 184,
+     "precision": 1.0,
+     "recall": 0.537,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.768,
+     "f1": 0.699,
+     "mcc": 0.528
+    }
+   }
+  },
+  "latest wins": {
+   "S1": {
+    "edge": {
+     "tp": 2688,
+     "fp": 368,
+     "fn": 0,
+     "tn": 0,
+     "precision": 0.88,
+     "recall": 1.0,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.5,
+     "f1": 0.936,
+     "mcc": null
+    },
+    "stretch": {
+     "tp": 367,
+     "fp": 184,
+     "fn": 0,
+     "tn": 0,
+     "precision": 0.666,
+     "recall": 1.0,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.5,
+     "f1": 0.8,
+     "mcc": null
+    }
+   },
+   "S2": {
+    "edge": {
+     "tp": 1519,
+     "fp": 368,
+     "fn": 1169,
+     "tn": 0,
+     "precision": 0.805,
+     "recall": 0.565,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.283,
+     "f1": 0.664,
+     "mcc": -0.291
+    },
+    "stretch": {
+     "tp": 246,
+     "fp": 184,
+     "fn": 121,
+     "tn": 0,
+     "precision": 0.572,
+     "recall": 0.67,
+     "specificity": 0.0,
+     "balanced_accuracy": 0.335,
+     "f1": 0.617,
+     "mcc": -0.376
+    }
+   },
+   "S4": {
+    "edge": {
+     "tp": 1203,
+     "fp": 0,
+     "fn": 1485,
+     "tn": 368,
+     "precision": 1.0,
+     "recall": 0.448,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.724,
+     "f1": 0.618,
+     "mcc": 0.298
+    },
+    "stretch": {
+     "tp": 197,
+     "fp": 0,
+     "fn": 170,
+     "tn": 184,
+     "precision": 1.0,
+     "recall": 0.537,
+     "specificity": 1.0,
+     "balanced_accuracy": 0.768,
+     "f1": 0.699,
+     "mcc": 0.528
+    }
+   }
+  }
+ },
+ "located_v1": {
+  "road_reports": 244,
+  "network_road": 113,
+  "no_road": 125,
+  "lifts": 6,
+  "none": 84,
+  "segment": 12,
+  "at": 9,
+  "unresolved": 8,
+  "hedged": 3
+ },
+ "located_v2": {
+  "road_reports": 291,
+  "network_road": 125,
+  "no_road": 160,
+  "lifts": 6,
+  "none": 87,
+  "segment": 21,
+  "at": 9,
+  "unresolved": 8,
+  "hedged": 3
+ },
+ "8dec18": {
+  "graph": 32,
+  "graph_76": 24,
+  "graph_395": 6,
+  "reference": 30,
+  "common": 19,
+  "only_ref": 11,
+  "only_ref_395": 11,
+  "only_graph": 13,
+  "only_graph_labelled": 0,
+  "km_graph": 44.6
+ },
+ "h76": [
+  [
+   "07 20:35",
+   "Closed",
+   "Old Highway 395",
+   "Gird Road",
+   "nan",
+   1,
+   "[message text removed]"
+  ],
+  [
+   "07 20:35",
+   "Closed",
+   "Old Highway 395",
+   "Gird Road",
+   "nan",
+   2,
+   "[message text removed]"
+  ],
+  [
+   "07 20:35",
+   "Closed",
+   "Gird Road",
+   "Old Highway 395",
+   "nan",
+   2,
+   "[message text removed]"
+  ],
+  [
+   "07 23:15",
+   "Closed",
+   "Camino del Rey",
+   "Old Highway 395",
+   "nan",
+   4,
+   "[message text removed]"
+  ],
+  [
+   "07 23:34",
+   "Closed",
+   "East Vista Way",
+   "Old Highway 395",
+   "nan",
+   13,
+   "[message text removed]"
+  ],
+  [
+   "07 23:34",
+   "Closed",
+   "East Vista Way",
+   "Old Highway 395",
+   "nan",
+   13,
+   "[message text removed]"
+  ],
+  [
+   "07 23:35",
+   "Closed",
+   "East Vista Way",
+   "Old Highway 395",
+   "nan",
+   13,
+   "[message text removed]"
+  ],
+  [
+   "08 00:59",
+   "Closed",
+   "nan",
+   "nan",
+   "North Santa Fe Avenue",
+   3,
+   "[message text removed]"
+  ],
+  [
+   "08 13:38",
+   "Closed",
+   "East Vista Way",
+   "I-15",
+   "nan",
+   6,
+   "[message text removed]"
+  ],
+  [
+   "08 14:55",
+   "Closed",
+   "I-15",
+   "College Boulevard",
+   "nan",
+   23,
+   "[message text removed]"
+  ],
+  [
+   "08 17:27",
+   "Closed",
+   "North Santa Fe Avenue",
+   "I-15",
+   "nan",
+   10,
+   "[message text removed]"
+  ],
+  [
+   "09 00:00",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   10,
+   "[message text removed]"
+  ],
+  [
+   "09 00:00",
+   "Closed",
+   "East Vista Way",
+   "I-15",
+   "nan",
+   6,
+   "[message text removed]"
+  ],
+  [
+   "09 03:14",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   5,
+   "[message text removed]"
+  ],
+  [
+   "09 03:14",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   5,
+   "[message text removed]"
+  ],
+  [
+   "09 03:14",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   5,
+   "[message text removed]"
+  ],
+  [
+   "09 03:14",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   5,
+   "[message text removed]"
+  ],
+  [
+   "09 03:14",
+   "Closed",
+   "nan",
+   "nan",
+   "I-15",
+   5,
+   "[message text removed]"
+  ],
+  [
+   "10 00:00",
+   "Closed",
+   "I-15",
+   "East Vista Way",
+   "nan",
+   13,
+   "[message text removed]"
+  ],
+  [
+   "11 00:44",
+   "Open",
+   "East Vista Way",
+   "I-15",
+   "nan",
+   13,
+   "[message text removed]"
+  ]
+ ],
+ "h76_end": {
+  "closed_before": 34,
+  "closed_without_lift_at_end": 21,
+  "closed_with_lift_at_end": 0
+ },
+ "fact_recall_v1": {
+  "out_of_area": {
+   "entity": {
+    "n": 2,
+    "found": 0,
+    "rate": 0.0
+   },
+   "entity+status": {
+    "n": 2,
+    "found": 0,
+    "rate": 0.0
+   }
+  },
+  "road": {
+   "entity": {
+    "n": 24,
+    "found": 22,
+    "rate": 0.917
+   },
+   "entity+status": {
+    "n": 24,
+    "found": 20,
+    "rate": 0.833
+   }
+  },
+  "shelter": {
+   "entity": {
+    "n": 18,
+    "found": 12,
+    "rate": 0.667
+   },
+   "entity+status": {
+    "n": 18,
+    "found": 10,
+    "rate": 0.556
+   }
+  },
+  "by_status": {
+   "AreaLift": {
+    "n": 1,
+    "found": 1,
+    "rate": 1.0
+   },
+   "Closed": {
+    "n": 22,
+    "found": 17,
+    "rate": 0.773
+   },
+   "Full": {
+    "n": 2,
+    "found": 2,
+    "rate": 1.0
+   },
+   "Open": {
+    "n": 14,
+    "found": 6,
+    "rate": 0.429
+   },
+   "PartialClosure": {
+    "n": 4,
+    "found": 3,
+    "rate": 0.75
+   },
+   "Uncertain": {
+    "n": 1,
+    "found": 1,
+    "rate": 1.0
+   }
+  }
+ },
+ "fact_recall_v2": {
+  "out_of_area": {
+   "entity": {
+    "n": 2,
+    "found": 0,
+    "rate": 0.0
+   },
+   "entity+status": {
+    "n": 2,
+    "found": 0,
+    "rate": 0.0
+   }
+  },
+  "road": {
+   "entity": {
+    "n": 24,
+    "found": 22,
+    "rate": 0.917
+   },
+   "entity+status": {
+    "n": 24,
+    "found": 22,
+    "rate": 0.917
+   }
+  },
+  "shelter": {
+   "entity": {
+    "n": 18,
+    "found": 13,
+    "rate": 0.722
+   },
+   "entity+status": {
+    "n": 18,
+    "found": 12,
+    "rate": 0.667
+   }
+  },
+  "by_status": {
+   "AreaLift": {
+    "n": 1,
+    "found": 1,
+    "rate": 1.0
+   },
+   "Closed": {
+    "n": 22,
+    "found": 17,
+    "rate": 0.773
+   },
+   "Full": {
+    "n": 2,
+    "found": 2,
+    "rate": 1.0
+   },
+   "Open": {
+    "n": 14,
+    "found": 10,
+    "rate": 0.714
+   },
+   "PartialClosure": {
+    "n": 4,
+    "found": 3,
+    "rate": 0.75
+   },
+   "Uncertain": {
+    "n": 1,
+    "found": 1,
+    "rate": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+id,road,direction,from,to,open_until,closed_from,closed_until,open_from,evidence
+R1,I-210,WB,I-5,CA 118,2019-10-11T04:02,2019-10-11T05:44,2019-10-12T04:32,2019-10-12T13:00,"closed both directions between the 118 and 5 (tweet 11 Oct 05:44 UTC); WB still closed at 9:32 pm PDT (Caltrans list); open at 6:00 am PDT 12 Oct (Caltrans update on CBS Los Angeles)"
+R2,I-210,EB,I-5,CA 118,2019-10-11T04:02,2019-10-11T05:44,2019-10-12T04:32,2019-10-12T13:00,"as R1"
+R3,I-5,SB,Calgrove Boulevard,I-210,2019-10-11T06:15,2019-10-11T07:02,2019-10-11T22:00,2019-10-11T22:28,"SigAlert 12:02 am PDT; reopened 3:20 pm PDT (The Signal), tweet 11 Oct 22:28 UTC"
+R4,I-5,NB,Roxford Street,Calgrove Boulevard,2019-10-11T06:15,2019-10-11T07:02,2019-10-12T00:27,2019-10-12T02:04,"SigAlert 12:02 am PDT; NB closed 118-Calgrove at 5:30 pm PDT; all lanes reopened, tweet 12 Oct 02:04 UTC; by 8 pm PDT (Patch)"
+R5,CA 14,SB,Newhall Avenue,I-5,2019-10-11T04:02,2019-10-11T10:00,2019-10-12T02:15,2019-10-12T04:32,"closed as of 3 am PDT (KHTS); closed at 7:15 pm PDT, open at 9:32 pm PDT (Caltrans lists)"
+R6,I-405,NB,CA 118,I-5,2019-10-11T06:15,2019-10-11T09:20,2019-10-12T01:26,2019-10-12T02:04,"closed about 2:20 am PDT (Daily News); reopened, tweet 12 Oct 02:04 UTC; by 8 pm PDT (Patch)"
+R7,CA 118,WB,Balboa Boulevard,De Soto Avenue,2019-10-11T12:30,2019-10-11T13:40,2019-10-11T17:30,2019-10-11T18:13,"now being closed at Balboa 13:14 UTC, closed De Soto-Reseda 13:40 UTC; open in both directions 18:09-18:13 UTC; by 11:30 am PDT (Patch)"
+R8,CA 118,EB,Kuehner Drive,I-210,2019-10-11T12:30,2019-10-11T14:05,2019-10-11T17:30,2019-10-11T18:13,"EB closed at Kuehner 13:32 UTC, both directions Kuehner-210 14:05 UTC; open 18:09-18:13 UTC"
+R9,The Old Road,,Pico Canyon Road,Sierra Highway,2019-10-11T10:00,2019-10-11T15:00,2019-10-12T02:30,,"shut down at Pico Canyon 15:00 UTC; from Pico Canyon Road to Sierra Highway (LA County Public Works); still closed 7:30 pm PDT (KHTS)"

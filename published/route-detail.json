@@ -1,0 +1,199 @@
+{
+ "S2": {
+  "by_shelter": {
+   "Pala Casino": 1050
+  },
+  "by_day": {
+   "Pala Casino 10": 560,
+   "Pala Casino 11": 490
+  }
+ },
+ "S4": {
+  "by_shelter": {
+   "Pala Casino": 1378
+  },
+  "by_day": {
+   "Pala Casino 10": 552,
+   "Pala Casino 11": 826
+  }
+ },
+ "system_states": {
+  "07 21:00": {
+   "Oceanside High School": [
+    "Unknown",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Unknown",
+    "Unknown"
+   ],
+   "Fallbrook High School": [
+    "Unknown",
+    "Unknown"
+   ],
+   "Pala Casino": [
+    "Unknown",
+    "Unknown"
+   ]
+  },
+  "08 09:00": {
+   "Oceanside High School": [
+    "Full",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Uncertain",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Unknown"
+   ]
+  },
+  "08 21:00": {
+   "Oceanside High School": [
+    "Full",
+    "Full"
+   ],
+   "Palomar College": [
+    "Open",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Unknown"
+   ]
+  },
+  "09 09:00": {
+   "Oceanside High School": [
+    "Closed",
+    "Full"
+   ],
+   "Palomar College": [
+    "Uncertain",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Unknown"
+   ]
+  },
+  "09 21:00": {
+   "Oceanside High School": [
+    "Closed",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Uncertain",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Unknown"
+   ]
+  },
+  "10 09:00": {
+   "Oceanside High School": [
+    "Closed",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Open",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Closed"
+   ]
+  },
+  "10 21:00": {
+   "Oceanside High School": [
+    "Closed",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Open",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Closed"
+   ]
+  },
+  "11 09:00": {
+   "Oceanside High School": [
+    "Closed",
+    "Unknown"
+   ],
+   "Palomar College": [
+    "Uncertain",
+    "Open"
+   ],
+   "Fallbrook High School": [
+    "Closed",
+    "Closed"
+   ],
+   "Pala Casino": [
+    "Open",
+    "Closed"
+   ]
+  }
+ },
+ "reference_shelters": {
+  "S0": {
+   "n": 4224,
+   "crosses": 1167,
+   "good": 3057,
+   "good_share": 0.724,
+   "extra_km": 0.0
+  },
+  "S1": {
+   "n": 4224,
+   "no_route": 1849,
+   "crosses": 0,
+   "good": 2375,
+   "good_share": 0.562,
+   "extra_km": 17.02
+  },
+  "S2": {
+   "n": 4224,
+   "crosses": 582,
+   "good": 3200,
+   "no_route": 442,
+   "good_share": 0.758,
+   "extra_km": 1.83
+  },
+  "S4": {
+   "n": 4224,
+   "crosses": 341,
+   "good": 3615,
+   "no_route": 268,
+   "good_share": 0.856,
+   "extra_km": 2.65
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "observations": 731,
+ "skipped": {},
+ "triples": 34617,
+ "rule_seconds": 395.0,
+ "supersedes": 7371,
+ "validUntil": 1200,
+ "lift_derived": 1786,
+ "moments": 13,
+ "agree": 1519,
+ "differ": 0,
+ "examples": [],
+ "state_query_last_moment": [
+  171,
+  171
+ ],
+ "shelters": {},
+ "violations": {
+  "Unresolved conflict: overlapping observations of one place with different statuses.": 19
+ }
+}

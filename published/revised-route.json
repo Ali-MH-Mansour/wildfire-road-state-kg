@@ -1,0 +1,130 @@
+{
+ "check: first version, reference shelters": {
+  "n": 4224,
+  "crosses": 341,
+  "shelter": 0,
+  "good": 3615,
+  "no_route": 268,
+  "share": {
+   "no_route": 6.3,
+   "crosses": 8.1,
+   "shelter": 0.0,
+   "good": 85.6
+  },
+  "extra_km": 2.65,
+  "wrong_shelters": {}
+ },
+ "revised, reference shelters": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 0,
+  "good": 3761,
+  "no_route": 397,
+  "share": {
+   "no_route": 9.4,
+   "crosses": 1.6,
+   "shelter": 0.0,
+   "good": 89.0
+  },
+  "extra_km": 2.93,
+  "wrong_shelters": {}
+ },
+ "revised, shelters from reports as before": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 1346,
+  "good": 2439,
+  "no_route": 397,
+  "share": {
+   "no_route": 9.4,
+   "crosses": 1.6,
+   "shelter": 31.9,
+   "good": 57.7
+  },
+  "extra_km": 2.65,
+  "wrong_shelters": {
+   "Pala Casino": 1346
+  }
+ },
+ "revised, shelters by the revised rules": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 1283,
+  "good": 2502,
+  "no_route": 397,
+  "share": {
+   "no_route": 9.4,
+   "crosses": 1.6,
+   "shelter": 30.4,
+   "good": 59.2
+  },
+  "extra_km": 2.45,
+  "wrong_shelters": {
+   "Pala Casino": 1283
+  }
+ },
+ "simple rule, revised reading, reference shelters": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 0,
+  "good": 3688,
+  "no_route": 470,
+  "share": {
+   "no_route": 11.1,
+   "crosses": 1.6,
+   "shelter": 0.0,
+   "good": 87.3
+  },
+  "extra_km": 4.4,
+  "wrong_shelters": {}
+ },
+ "simple rule, revised reading, shelters from reports": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 987,
+  "good": 2725,
+  "no_route": 470,
+  "share": {
+   "no_route": 11.1,
+   "crosses": 1.6,
+   "shelter": 23.4,
+   "good": 64.5
+  },
+  "extra_km": 3.02,
+  "wrong_shelters": {
+   "Pala Casino": 987
+  }
+ },
+ "revised without closures that have no reference label, reference shelters": {
+  "n": 4224,
+  "crosses": 66,
+  "shelter": 0,
+  "good": 3940,
+  "no_route": 218,
+  "share": {
+   "no_route": 5.2,
+   "crosses": 1.6,
+   "shelter": 0.0,
+   "good": 93.3
+  },
+  "extra_km": 1.18,
+  "wrong_shelters": {}
+ },
+ "shelter_states (name, reference, revised): moments": {
+  "Oceanside High School | Unknown | Unknown": 19,
+  "Palomar College | Unknown | Unknown": 1,
+  "Fallbrook High School | Unknown | Unknown": 1,
+  "Pala Casino | Unknown | Unknown": 1,
+  "Oceanside High School | Unknown | Full": 4,
+  "Palomar College | Unknown | Uncertain": 3,
+  "Fallbrook High School | Unknown | Open": 2,
+  "Pala Casino | Unknown | Open": 16,
+  "Oceanside High School | Unknown | Open": 1,
+  "Fallbrook High School | Closed | Closed": 29,
+  "Palomar College | Open | Uncertain": 8,
+  "Palomar College | Open | Open": 19,
+  "Oceanside High School | Full | Full": 8,
+  "Palomar College | Open | Closed": 1,
+  "Pala Casino | Closed | Open": 15
+ }
+}

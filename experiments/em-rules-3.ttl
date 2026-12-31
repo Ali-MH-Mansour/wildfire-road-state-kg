@@ -1,0 +1,75 @@
+@prefix em:  <http://example.org/em#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Revised rules (version 3). Replaces code/em-rules.ttl, which is kept as version 2.
+# LATER(n, o), used by strata 1 and 2. A report known to the minute has intervalStart = intervalEnd;
+# one dated by its day has the start and the end of that day. n is later than o if
+#   n ends after o ends, and n is not a day report whose day contains the minute of o; or
+#   n is a minute report that falls into the day of the day report o.
+# So a news item without an hour never overrides a message of the same day with an hour.
+
+em:intervalStart a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:range xsd:integer ;
+    rdfs:comment "Earliest moment the claim can refer to; equals em:intervalEnd for minute-precise reports." .
+em:liftRoad a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:domain em:AreaLiftReport ; rdfs:range em:Road ;
+    rdfs:comment "Restricts a lift to one road." .
+em:liftDirection a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:domain em:AreaLiftReport ; rdfs:range em:Direction ;
+    rdfs:comment "Restricts a lift to one direction of travel." .
+em:leadsTo a owl:ObjectProperty ; rdfs:domain em:RoadSegment ; rdfs:range em:Direction ;
+    rdfs:comment "Direction of the road over the next 2 km from the segment, computed geometrically." .
+em:affectedBy a owl:ObjectProperty ; rdfs:domain em:Area ; rdfs:range em:Hazard ;
+    rdfs:comment "The hazard that the graph describes; a lift for another hazard has no effect here." .
+em:PlannedLiftReport a owl:Class ; rdfs:subClassOf em:Report ; owl:disjointWith em:AreaLiftReport ;
+    rdfs:comment "Announces a lift that has not happened yet; no rule uses it." .
+
+em:LiftRules a sh:NodeShape ;
+    sh:targetClass em:AreaLiftReport ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 1 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT {
+                ?d a em:RoadObservation , em:Observation ; em:about ?p ; em:status em:Open ;
+                   em:certainty em:LiftInferred ; em:intervalStart ?Ls ; em:intervalEnd ?L ; em:t ?L ;
+                   em:derivedFrom $this ; em:directlySupersedes ?o .
+            } WHERE {
+                $this em:liftsClosuresOf ?h ; em:liftArea ?A ; em:intervalStart ?Ls ; em:intervalEnd ?L .
+                ?A em:affectedBy ?h .
+                ?o a em:RoadObservation ; em:about ?p ; em:status ?s ; em:intervalStart ?as ; em:intervalEnd ?a .
+                FILTER (?s IN (em:Closed, em:PartialClosure, em:Uncertain))
+                FILTER ((?L > ?a && (?Ls > ?a || ?as < ?a)) || (?Ls = ?L && ?as < ?a && ?L >= ?as))      # LATER
+                ?p em:withinArea ?A .
+                OPTIONAL { $this em:liftRoad ?R }
+                OPTIONAL { $this em:liftDirection ?D }
+                FILTER (!BOUND(?R) || EXISTS { ?p em:partOfRoad ?R })
+                FILTER (!BOUND(?D) || EXISTS { ?p em:leadsTo ?D })
+                FILTER NOT EXISTS { ?o em:hasCause ?c . FILTER (?c != ?h) }
+                BIND (IRI(CONCAT(STR($this), "-lifts-", ENCODE_FOR_URI(STR(?o)))) AS ?d)
+            }""" ] .
+
+em:SupersessionRules a sh:NodeShape ;
+    sh:targetClass em:Observation ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 2 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT { ?n em:directlySupersedes $this . } WHERE {
+                $this em:about ?p ; em:intervalStart ?as ; em:intervalEnd ?a ; em:certainty ?ca .
+                ?ca em:rank ?ra .
+                ?n em:about ?p ; em:intervalStart ?bs ; em:intervalEnd ?b ; em:certainty ?cb .
+                ?cb em:rank ?rb .
+                FILTER (?n != $this && ?rb >= ?ra)
+                FILTER ((?b > ?a && (?bs > ?a || ?as < ?a)) || (?bs = ?b && ?as < ?a && ?b >= ?as))      # LATER
+                FILTER NOT EXISTS { ?n em:derivedFrom ?l }
+            }""" ] ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 3 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT { $this em:validUntil ?end . } WHERE {
+                { SELECT $this (MIN(?e) AS ?end) WHERE {
+                    { ?n em:directlySupersedes $this ; em:intervalEnd ?e . }
+                    UNION
+                    { $this em:status em:ShelterFull ; em:intervalEnd ?a . BIND (?a + 86400 AS ?e) }
+                  } GROUP BY $this }
+                FILTER (BOUND(?end))
+            }""" ] .

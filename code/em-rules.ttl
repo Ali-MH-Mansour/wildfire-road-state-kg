@@ -1,0 +1,66 @@
+@prefix em:  <http://example.org/em#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# The supersession operator, as stratified SHACL-AF SPARQL rules.
+# pyshacl runs them in sh:order, once each (no iteration), before validation.
+#
+#   stratum 1  area lift     : a lift of hazard H in area A, at time L, supersedes every
+#                              earlier Closed / PartialClosure / Uncertain observation of a
+#                              place in A whose only stated cause is H (or none); it adds
+#                              an Open observation with certainty LiftInferred,
+#                              derived from the lift
+#   stratum 2  supersession  : a newer observation of the same place supersedes an older
+#                              one only if its certainty rank is at least as high;
+#                              an observation derived from a lift supersedes nothing here,
+#                              only the source it was derived from, in stratum 1
+#   stratum 3  validity      : an observation is valid until the earliest time of an
+#                              observation that supersedes it; a Full shelter also ends
+#                              24 h after it was reported
+#
+# Times are em:intervalEnd (epoch seconds): the moment the claim is known, which is the
+# end of the local day for date-only sources. Strata 2-3 use NOT EXISTS / MIN, so
+# they are non-monotonic and must run in this order on the output of the stratum before.
+
+em:LiftRules a sh:NodeShape ;
+    sh:targetClass em:AreaLiftReport ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 1 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT {
+                ?d a em:RoadObservation , em:Observation ; em:about ?p ; em:status em:Open ;
+                   em:certainty em:LiftInferred ; em:intervalEnd ?L ; em:t ?L ;
+                   em:derivedFrom $this ; em:directlySupersedes ?o .
+            } WHERE {
+                $this em:liftsClosuresOf ?h ; em:liftArea ?A ; em:intervalEnd ?L .
+                ?o a em:RoadObservation ; em:about ?p ; em:status ?s ; em:intervalEnd ?a .
+                FILTER (?s IN (em:Closed, em:PartialClosure, em:Uncertain) && ?a < ?L)
+                ?p em:withinArea ?A .
+                FILTER NOT EXISTS { ?o em:hasCause ?c . FILTER (?c != ?h) }
+                BIND (IRI(CONCAT(STR($this), "-lifts-", ENCODE_FOR_URI(STR(?o)))) AS ?d)   # injective in ?o
+            }""" ] .
+
+em:SupersessionRules a sh:NodeShape ;
+    sh:targetClass em:Observation ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 2 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT { ?n em:directlySupersedes $this . } WHERE {
+                $this em:about ?p ; em:intervalEnd ?a ; em:certainty ?ca .
+                ?ca em:rank ?ra .
+                ?n em:about ?p ; em:intervalEnd ?b ; em:certainty ?cb .
+                ?cb em:rank ?rb .
+                FILTER (?n != $this && ?b > ?a && ?rb >= ?ra)
+                FILTER NOT EXISTS { ?n em:derivedFrom ?l }        # lift scope is stratum 1 only
+            }""" ] ;
+    sh:rule [ a sh:SPARQLRule ; sh:order 3 ;
+        sh:construct """
+            PREFIX em: <http://example.org/em#>
+            CONSTRUCT { $this em:validUntil ?end . } WHERE {
+                { SELECT $this (MIN(?e) AS ?end) WHERE {
+                    { ?n em:directlySupersedes $this ; em:intervalEnd ?e . }
+                    UNION
+                    { $this em:status em:ShelterFull ; em:intervalEnd ?a . BIND (?a + 86400 AS ?e) }
+                  } GROUP BY $this }
+                FILTER (BOUND(?end))
+            }""" ] .

@@ -1,0 +1,225 @@
+{
+ "reports": 58,
+ "located": {
+  "segment": 23,
+  "none": 30,
+  "unresolved": 2,
+  "at": 3
+ },
+ "lifts_area": 1,
+ "lifts_foreign": 1,
+ "lifts_road": 0,
+ "planned": 0,
+ "results": {
+  "revised": {
+   "tp": 455,
+   "fp": 0,
+   "fn": 36,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.927,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.963,
+   "f1": 0.962,
+   "mcc": 0.786,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "- reading": {
+   "tp": 298,
+   "fp": 0,
+   "fn": 193,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.607,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.803,
+   "f1": 0.755,
+   "mcc": 0.406,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "- location": {
+   "tp": 455,
+   "fp": 0,
+   "fn": 36,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.927,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.963,
+   "f1": 0.962,
+   "mcc": 0.786,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "- lift scope": {
+   "tp": 240,
+   "fp": 0,
+   "fn": 251,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.489,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.744,
+   "f1": 0.657,
+   "mcc": 0.33,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "- time precision": {
+   "tp": 455,
+   "fp": 0,
+   "fn": 36,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.927,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.963,
+   "f1": 0.962,
+   "mcc": 0.786,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "old rules, new reading": {
+   "tp": 240,
+   "fp": 0,
+   "fn": 251,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.489,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.744,
+   "f1": 0.657,
+   "mcc": 0.33,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "v2": {
+   "tp": 157,
+   "fp": 0,
+   "fn": 334,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.32,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.66,
+   "f1": 0.485,
+   "mcc": 0.238,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "latest, new reading": {
+   "tp": 455,
+   "fp": 0,
+   "fn": 36,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.927,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.963,
+   "f1": 0.962,
+   "mcc": 0.786,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "latest + direction, new reading": {
+   "tp": 455,
+   "fp": 0,
+   "fn": 36,
+   "tn": 72,
+   "precision": 1.0,
+   "recall": 0.927,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.963,
+   "f1": 0.962,
+   "mcc": 0.786,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "whole road, new reading": {
+   "tp": 491,
+   "fp": 62,
+   "fn": 0,
+   "tn": 10,
+   "precision": 0.888,
+   "recall": 1.0,
+   "specificity": 0.139,
+   "balanced_accuracy": 0.569,
+   "f1": 0.941,
+   "mcc": 0.351,
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCCCCCCCCCCCCCCCCCC.......",
+    "Q4": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCC..................xxxxx",
+    "Q5": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "oox...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  }
+ }
+}

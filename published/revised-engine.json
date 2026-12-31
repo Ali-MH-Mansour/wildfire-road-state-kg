@@ -1,0 +1,8 @@
+{
+ "sparql_engine_triples": 2947,
+ "pyshacl_triples": 2947,
+ "only_sparql": 0,
+ "only_pyshacl": 0,
+ "sparql_seconds": 5.1,
+ "pyshacl_seconds": 115.9
+}

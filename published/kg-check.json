@@ -1,0 +1,42 @@
+{
+ "reference": {
+  "observations": 116,
+  "skipped": {},
+  "triples": 2770,
+  "derived": 976,
+  "rule_seconds": 1.2,
+  "supersedes": 145,
+  "validUntil": 103,
+  "lift_derived": 91,
+  "violations": {
+   "A road observation must be about a road segment or a road in the network.": 3,
+   "Unresolved conflict: overlapping observations of one place with different statuses.": 1
+  },
+  "moments": 32,
+  "agree": 1520,
+  "differ": 0,
+  "examples": []
+ },
+ "system": {
+  "observations": 422,
+  "skipped": {
+   "road not named": 159,
+   "shelter status Mentioned": 85,
+   "road status Mixed": 1,
+   "shelter status NotAShelter": 1
+  },
+  "triples": 22063,
+  "derived": 16795,
+  "rule_seconds": 80.2,
+  "supersedes": 6015,
+  "validUntil": 788,
+  "lift_derived": 1249,
+  "violations": {
+   "Unresolved conflict: overlapping observations of one place with different statuses.": 21
+  },
+  "moments": 32,
+  "agree": 1315,
+  "differ": 0,
+  "examples": []
+ }
+}

@@ -1,0 +1,347 @@
+ts,source_type,stream_id,kind,road,status,raw_status,certainty,cause,direction,from,to,at,shelter
+1570752000,News,CrisisFACTS-006-News-4-14,road,I-5,Closed,Closed,stated,fire,NB,,,Calgrove Boulevard,
+1570752000,News,CrisisFACTS-006-News-1-18,road,,Closed,Closed,stated,fire,,,,,
+1570752000,News,CrisisFACTS-006-News-4-25,road,I-5,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1570752000,News,CrisisFACTS-006-News-4-27,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570752000,News,CrisisFACTS-006-News-4-27,shelter,,Open,,,,,,,,Granada Hills Recreation Center
+1570769451,Twitter,CrisisFACTS-006-Twitter-24733-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570769465,Twitter,CrisisFACTS-006-Twitter-49108-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570769582,Twitter,CrisisFACTS-006-Twitter-34447-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570769857,Twitter,CrisisFACTS-006-Twitter-22890-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570771840,Twitter,CrisisFACTS-006-Twitter-48707-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570772042,Twitter,CrisisFACTS-006-Twitter-49586-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570772690,Twitter,CrisisFACTS-006-Twitter-46270-0,road,I-210,Closed,Closed,stated,fire,BOTH DIRECTIONS,CA 118,,,
+1570774056,Twitter,CrisisFACTS-006-Twitter-46157-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570775124,Twitter,CrisisFACTS-006-Twitter-32407-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570775486,Twitter,CrisisFACTS-006-Twitter-14329-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570776959,Twitter,CrisisFACTS-006-Twitter-42057-0,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570777769,Twitter,CrisisFACTS-006-Twitter-2993-0,road,,Closed,Closed,stated,fire,,,,,
+1570778311,Twitter,CrisisFACTS-006-Twitter-18537-0,road,,Closed,Closed,stated,fire,,,,,
+1570778382,Twitter,CrisisFACTS-006-Twitter-7644-0,shelter,,Mentioned,,,,,,,,Sylmar Recreation Center
+1570778601,Twitter,CrisisFACTS-006-Twitter-27192-0,shelter,,Open,,,,,,,,SaddleridgeFire Evacuation Center
+1570778601,Twitter,CrisisFACTS-006-Twitter-27192-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570778605,Twitter,CrisisFACTS-006-Twitter-3295-0,shelter,,Open,,,,,,,,SaddleridgeFire Evacuation Center
+1570778605,Twitter,CrisisFACTS-006-Twitter-3295-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570779868,Twitter,CrisisFACTS-006-Twitter-12582-0,road,I-210,Closed,Closed,stated,fire,,,,I-5,
+1570781004,Twitter,CrisisFACTS-006-Twitter-6410-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570781196,Twitter,CrisisFACTS-006-Twitter-25974-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570781539,Twitter,CrisisFACTS-006-Twitter-46378-0,shelter,,Open,,,,,,,,Granada Hills Recreation Center
+1570782207,Twitter,CrisisFACTS-006-Twitter-38832-0,shelter,,Open,,,,,,,,Granada Hills Recreation Center
+1570784312,Twitter,CrisisFACTS-006-Twitter-37073-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570784338,Twitter,CrisisFACTS-006-Twitter-34451-0,shelter,,Open,,,,,,,,GranadaHills Recreation Center
+1570784404,Twitter,CrisisFACTS-006-Twitter-9044-0,road,,Closed,Closed,stated,fire,,,,,
+1570785262,Twitter,CrisisFACTS-006-Twitter-4855-0,road,,Closed,Closed,stated,fire,,,,,
+1570785847,Reddit,CrisisFACTS-006-Reddit-s23-0,road,,Closed,Closed,stated,fire,,,,,
+1570785925,Twitter,CrisisFACTS-006-Twitter-44736-0,road,,Closed,Closed,stated,fire,,,,,
+1570786707,Reddit,CrisisFACTS-006-Reddit-s43-2,shelter,,Open,,,,,,,,Sylmar Rec Center
+1570786707,Reddit,CrisisFACTS-006-Reddit-s43-2,shelter,,Open,,,,,,,,Granada Hills Rec Center
+1570786707,Reddit,CrisisFACTS-006-Reddit-s43-c8-1,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570787643,Twitter,CrisisFACTS-006-Twitter-42902-0,road,,Closed,Closed,stated,fire,,,,,
+1570788526,Twitter,CrisisFACTS-006-Twitter-45606-0,road,The Old Road,Closed,Closed,stated,unknown,,,,,
+1570789146,Twitter,CrisisFACTS-006-Twitter-38525-0,road,,Closed,Closed,stated,fire,,,,,
+1570789692,Twitter,CrisisFACTS-006-Twitter-45388-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570790472,Twitter,CrisisFACTS-006-Twitter-32290-0,road,,Closed,Closed,stated,fire,,,,,
+1570790612,Twitter,CrisisFACTS-006-Twitter-30560-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570790842,Reddit,CrisisFACTS-006-Reddit-s16-0,road,,Closed,Closed,stated,fire,,,,,
+1570791670,Twitter,CrisisFACTS-006-Twitter-25046-0,road,CA 118,Closed,Closed,stated,fire,SOUTHBOUND,,,,
+1570791768,Twitter,CrisisFACTS-006-Twitter-26799-0,road,,Closed,Closed,stated,unknown,,,,,
+1570791953,Twitter,CrisisFACTS-006-Twitter-17077-0,road,,Closed,Closed,stated,fire,,,,,
+1570792529,Twitter,CrisisFACTS-006-Twitter-44924-0,road,,Closed,Closed,stated,unknown,,,,,
+1570792799,Twitter,CrisisFACTS-006-Twitter-27317-0,shelter,,Full,,,,,,,,Granada Hills Recreation Center
+1570794455,Twitter,CrisisFACTS-006-Twitter-43418-0,shelter,,Full,,,,,,,,Granada Hills Recreation Center
+1570795217,Twitter,CrisisFACTS-006-Twitter-34777-0,road,,Closed,Closed,stated,fire,,,,,
+1570795624,Twitter,CrisisFACTS-006-Twitter-36280-0,shelter,,Mentioned,,,,,,,,Hansen Dam Equestrian Center
+1570796072,Twitter,CrisisFACTS-006-Twitter-22077-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570796206,Twitter,CrisisFACTS-006-Twitter-30564-0,shelter,,Closed,,,,,,,,Granada Hills Rec Center
+1570796388,Twitter,CrisisFACTS-006-Twitter-30852-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570797528,Twitter,CrisisFACTS-006-Twitter-44833-0,road,,Closed,Closed,stated,unknown,,,,,
+1570798530,Twitter,CrisisFACTS-006-Twitter-19810-0,road,,Closed,Closed,stated,fire,,,,,
+1570798798,Twitter,CrisisFACTS-006-Twitter-6422-0,road,CA 118,Closed,Closed,stated,fire,WB,,,,
+1570798978,Twitter,CrisisFACTS-006-Twitter-18635-0,road,,Closed,Closed,stated,fire,,,,,
+1570799005,Twitter,CrisisFACTS-006-Twitter-35080-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570799220,Twitter,CrisisFACTS-006-Twitter-36179-0,road,,Closed,Closed,stated,fire,,,,,
+1570799253,Twitter,CrisisFACTS-006-Twitter-36178-0,road,,Closed,Closed,stated,fire,,,,,
+1570799586,Twitter,CrisisFACTS-006-Twitter-44552-0,road,,Closed,Closed,stated,unknown,,,,,
+1570799689,Twitter,CrisisFACTS-006-Twitter-4966-0,road,CA 118,Closed,Closed,stated,fire,,,,,
+1570799853,Twitter,CrisisFACTS-006-Twitter-5064-0,road,,Closed,Closed,stated,fire,,,,,
+1570800511,Twitter,CrisisFACTS-006-Twitter-32620-0,road,,Closed,Closed,stated,fire,,,,,
+1570800731,Twitter,CrisisFACTS-006-Twitter-29412-0,road,CA 118,Closed,Closed,stated,fire,EB,,,Kuehner Drive,
+1570800861,Twitter,CrisisFACTS-006-Twitter-39351-0,road,,Closed,Closed,stated,fire,,,,,
+1570800864,Twitter,CrisisFACTS-006-Twitter-20147-0,road,CA 118,Closed,Closed,stated,fire,EASTBOUND,,,Kuehner Drive,
+1570800883,Twitter,CrisisFACTS-006-Twitter-46840-0,road,,Closed,Closed,stated,fire,,,,,
+1570800961,Twitter,CrisisFACTS-006-Twitter-42350-0,road,,Closed,Closed,stated,fire,,,,,
+1570801253,Twitter,CrisisFACTS-006-Twitter-9144-0,road,CA 118,Closed,Closed,stated,fire,EB,De Soto Avenue,,,
+1570801431,Twitter,CrisisFACTS-006-Twitter-25050-0,road,I-5,Closed,Closed,stated,unknown,BOTH DIRECTIONS,Roxford Street,Calgrove Boulevard,,
+1570801848,Twitter,CrisisFACTS-006-Twitter-12792-0,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570802477,Twitter,CrisisFACTS-006-Twitter-20478-0,road,,Closed,Closed,stated,fire,,,,,
+1570802616,Twitter,CrisisFACTS-006-Twitter-33342-0,road,,Closed,Closed,stated,fire,,,,,
+1570802709,Twitter,CrisisFACTS-006-Twitter-11315-0,road,CA 118,Closed,Closed,stated,fire,BOTH DIRECTIONS,Kuehner Drive,I-210,,
+1570802748,Twitter,CrisisFACTS-006-Twitter-31874-0,road,,Closed,Closed,stated,fire,,,,,
+1570803003,Twitter,CrisisFACTS-006-Twitter-48503-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570803098,Twitter,CrisisFACTS-006-Twitter-5493-0,shelter,,Mentioned,,,,,,,,Northridge Rec Center
+1570803212,Twitter,CrisisFACTS-006-Twitter-7124-0,road,CA 118,Closed,Closed,stated,fire,BOTH DIRECTIONS,Kuehner Drive,I-210,,
+1570803495,Twitter,CrisisFACTS-006-Twitter-37291-0,road,,Closed,Closed,stated,fire,,,,,
+1570804015,Twitter,CrisisFACTS-006-Twitter-1347-0,road,,Closed,Closed,stated,fire,,,,,
+1570804047,Twitter,CrisisFACTS-006-Twitter-5396-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570804561,Twitter,CrisisFACTS-006-Twitter-5276-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570804742,Twitter,CrisisFACTS-006-Twitter-13864-0,road,CA 118,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1570804940,Twitter,CrisisFACTS-006-Twitter-33958-0,road,,Closed,Closed,stated,fire,,,,,
+1570804992,Twitter,CrisisFACTS-006-Twitter-47996-0,road,,Closed,Closed,stated,fire,,,,,
+1570805112,Twitter,CrisisFACTS-006-Twitter-16650-0,road,,Closed,Closed,stated,fire,,,,,
+1570805479,Twitter,CrisisFACTS-006-Twitter-38408-0,road,I-405,Closed,Closed,stated,fire,,,,,
+1570805723,Twitter,CrisisFACTS-006-Twitter-31877-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570805780,Twitter,CrisisFACTS-006-Twitter-32423-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570806006,Twitter,CrisisFACTS-006-Twitter-37718-0,road,The Old Road,Closed,Closed,stated,fire,,,,,
+1570806058,Twitter,CrisisFACTS-006-Twitter-11432-0,shelter,,Open,,,,,,,,Northridge Center
+1570806274,Twitter,CrisisFACTS-006-Twitter-9752-0,shelter,,Open,,,,,,,,SaddleridgeFire  Northridge Rec Center
+1570806567,Twitter,CrisisFACTS-006-Twitter-21785-0,road,,Closed,Closed,stated,fire,,,,,
+1570806642,Twitter,CrisisFACTS-006-Twitter-36097-0,shelter,,Open,,,,,,,,SaddleridgeFire  Northridge Rec Center
+1570806823,Twitter,CrisisFACTS-006-Twitter-24955-0,road,,Closed,Closed,stated,fire,,,,,
+1570807560,Twitter,CrisisFACTS-006-Twitter-1861-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570807835,Twitter,CrisisFACTS-006-Twitter-44223-0,road,East Los Angeles Avenue,Open,Open,stated,unknown,,,,,
+1570807835,Twitter,CrisisFACTS-006-Twitter-44223-0,shelter,,Open,,,,,,,,Rancho Santa Susana Community Center
+1570808013,Twitter,CrisisFACTS-006-Twitter-38842-0,road,,Closed,Closed,stated,fire,,,,,
+1570808118,Twitter,CrisisFACTS-006-Twitter-18039-0,road,,Closed,Closed,stated,fire,,,,,
+1570808240,Twitter,CrisisFACTS-006-Twitter-17290-0,road,I-5,Closed,Closed,stated,fire,SB,,,,
+1570808355,Twitter,CrisisFACTS-006-Twitter-32293-0,road,,Closed,Closed,stated,fire,,,,,
+1570808487,Twitter,CrisisFACTS-006-Twitter-31379-0,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570808744,Twitter,CrisisFACTS-006-Twitter-1351-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570809126,Twitter,CrisisFACTS-006-Twitter-48100-0,road,,Closed,Closed,stated,fire,,,,,
+1570809379,Twitter,CrisisFACTS-006-Twitter-25166-0,road,,Closed,Closed,stated,fire,,,,,
+1570809596,Twitter,CrisisFACTS-006-Twitter-48101-0,shelter,,Open,,,,,,,,Northridge Recreation Center
+1570809747,Twitter,CrisisFACTS-006-Twitter-41608-0,road,,Closed,Closed,stated,fire,,,,,
+1570809873,Twitter,CrisisFACTS-006-Twitter-31380-0,road,,Closed,Closed,stated,fire,,,,,
+1570810054,Twitter,CrisisFACTS-006-Twitter-1656-0,road,,Closed,Closed,stated,fire,,,,,
+1570810261,Twitter,CrisisFACTS-006-Twitter-45102-0,road,I-5,Closed,Closed,stated,fire,SB,,,CA 118,
+1570810366,Twitter,CrisisFACTS-006-Twitter-28787-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570810454,Twitter,CrisisFACTS-006-Twitter-33652-0,road,CA 118,Closed,Closed,stated,fire,EB,,,,
+1570810964,Twitter,CrisisFACTS-006-Twitter-47675-0,road,,Closed,Closed,stated,fire,,,,,
+1570811219,Twitter,CrisisFACTS-006-Twitter-2492-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570812085,Twitter,CrisisFACTS-006-Twitter-8605-0,shelter,,Full,,,,,,,,Sylmar Rec Center
+1570812085,Twitter,CrisisFACTS-006-Twitter-8605-0,shelter,,Full,,,,,,,,Northridge Rec Center
+1570812247,Twitter,CrisisFACTS-006-Twitter-44440-0,shelter,,Full,,,,,,,,Sylmar Rec Center
+1570812399,Twitter,CrisisFACTS-006-Twitter-25170-0,road,,Closed,Closed,stated,fire,,,,,
+1570812408,Twitter,CrisisFACTS-006-Twitter-36497-0,shelter,,Full,,,,,,,,Sylmar Rec Center
+1570812988,Twitter,CrisisFACTS-006-Twitter-28904-0,road,,Closed,Closed,stated,fire,,,,,
+1570813009,Twitter,CrisisFACTS-006-Twitter-6222-0,shelter,,Closed,,,,,,,,The Granada Hills Community Center
+1570813168,Twitter,CrisisFACTS-006-Twitter-27327-0,shelter,,Mentioned,,,,,,,,SaddleridgeFire Evacuation Center
+1570813168,Twitter,CrisisFACTS-006-Twitter-27327-0,shelter,,Mentioned,,,,,,,,Northridge Rec Center
+1570813727,Twitter,CrisisFACTS-006-Twitter-30167-0,road,,Closed,Closed,stated,unknown,,,,,
+1570814014,Twitter,CrisisFACTS-006-Twitter-47781-0,road,,Closed,Closed,stated,fire,,,,,
+1570814107,Twitter,CrisisFACTS-006-Twitter-11325-0,road,,Closed,Closed,stated,fire,,,,,
+1570814428,Twitter,CrisisFACTS-006-Twitter-48423-0,road,,Closed,Closed,stated,unknown,,,,,
+1570816153,Twitter,CrisisFACTS-006-Twitter-8840-0,road,,Open,Open,stated,unknown,,,,,
+1570816153,Twitter,CrisisFACTS-006-Twitter-8840-0,shelter,,Open,,,,,,,,Northridge Recreation Center
+1570816174,Twitter,CrisisFACTS-006-Twitter-45825-0,road,,Closed,Closed,stated,fire,,,,,
+1570816203,Twitter,CrisisFACTS-006-Twitter-49511-0,road,,Closed,Closed,stated,fire,,,,,
+1570816362,Twitter,CrisisFACTS-006-Twitter-18853-0,road,,Closed,Closed,stated,fire,,,,,
+1570816671,Twitter,CrisisFACTS-006-Twitter-38535-0,road,,Closed,Closed,stated,fire,,,,,
+1570816937,Twitter,CrisisFACTS-006-Twitter-31475-0,road,CA 118,Closed,Closed,stated,fire,EB,,,,
+1570816993,Twitter,CrisisFACTS-006-Twitter-45826-0,shelter,,Open,,,,,,,,New Evacuation Center
+1570816993,Twitter,CrisisFACTS-006-Twitter-45826-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570817209,Twitter,CrisisFACTS-006-Twitter-22583-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570817232,Twitter,CrisisFACTS-006-Twitter-25686-0,road,,Closed,Closed,stated,unknown,,,,,
+1570817349,Twitter,CrisisFACTS-006-Twitter-32526-0,road,,Closed,Closed,stated,fire,,,,,
+1570817390,Twitter,CrisisFACTS-006-Twitter-45721-0,road,CA 118,Open,Open,stated,fire,BOTH DIRECTIONS,,,,
+1570817498,Twitter,CrisisFACTS-006-Twitter-41416-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570817560,Twitter,CrisisFACTS-006-Twitter-21181-0,shelter,,Mentioned,,,,,,,,SaddleridgeFire Evacuation Center
+1570817560,Twitter,CrisisFACTS-006-Twitter-21181-0,shelter,,Mentioned,,,,,,,,Sylmar Recreation Center
+1570817560,Twitter,CrisisFACTS-006-Twitter-21181-0,shelter,,Mentioned,,,,,,,,Northridge Recreation Center
+1570817729,Twitter,CrisisFACTS-006-Twitter-6225-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570817967,Twitter,CrisisFACTS-006-Twitter-43315-0,road,,Closed,Closed,stated,fire,,,,,
+1570818158,Twitter,CrisisFACTS-006-Twitter-44025-0,road,I-5,Closed,Closed,stated,fire,SB,,,CA 118,
+1570818239,Twitter,CrisisFACTS-006-Twitter-26618-0,shelter,,Mentioned,,,,,,,,Lanark Rec Center
+1570818273,Twitter,CrisisFACTS-006-Twitter-25991-0,shelter,,Mentioned,,,,,,,,Northridge Recreation Center
+1570818476,Twitter,CrisisFACTS-006-Twitter-35313-0,road,,Closed,Closed,stated,fire,,,,,
+1570818568,Twitter,CrisisFACTS-006-Twitter-38032-0,road,,Closed,Closed,stated,fire,,,,,
+1570818869,Reddit,CrisisFACTS-006-Reddit-s21-0,road,,Closed,Closed,stated,fire,,,,,
+1570819015,Twitter,CrisisFACTS-006-Twitter-501-0,road,,Closed,Closed,stated,fire,,,,,
+1570819301,Twitter,CrisisFACTS-006-Twitter-45828-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570819510,Twitter,CrisisFACTS-006-Twitter-12911-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1570819510,Twitter,CrisisFACTS-006-Twitter-12911-0,shelter,,Mentioned,,,,,,,,Lanark Recreation Center
+1570819512,Twitter,CrisisFACTS-006-Twitter-39077-0,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570819537,Twitter,CrisisFACTS-006-Twitter-22485-0,shelter,,Closed,,,,,,,,Lanark Recreation Center
+1570819727,Twitter,CrisisFACTS-006-Twitter-10718-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570819881,Twitter,CrisisFACTS-006-Twitter-3629-0,road,I-5,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,,
+1570819945,Twitter,CrisisFACTS-006-Twitter-3310-0,road,,Closed,Closed,stated,fire,,,,,
+1570820352,Twitter,CrisisFACTS-006-Twitter-11652-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570820352,Twitter,CrisisFACTS-006-Twitter-38961-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570820353,Twitter,CrisisFACTS-006-Twitter-32193-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570820420,Twitter,CrisisFACTS-006-Twitter-28797-0,road,,Closed,Closed,stated,fire,,,,,
+1570821692,Twitter,CrisisFACTS-006-Twitter-12086-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570821693,Twitter,CrisisFACTS-006-Twitter-18335-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570821953,Twitter,CrisisFACTS-006-Twitter-32944-0,road,,Closed,Closed,stated,fire,,,,,
+1570822305,Twitter,CrisisFACTS-006-Twitter-11967-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570822305,Twitter,CrisisFACTS-006-Twitter-17088-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570822306,Twitter,CrisisFACTS-006-Twitter-22803-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570822370,Twitter,CrisisFACTS-006-Twitter-36394-0,road,,Closed,Closed,stated,fire,,,,,
+1570822540,Twitter,CrisisFACTS-006-Twitter-39565-0,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570822634,Twitter,CrisisFACTS-006-Twitter-40673-0,road,,Closed,Closed,stated,fire,,,,,
+1570823007,Twitter,CrisisFACTS-006-Twitter-45110-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570823109,Twitter,CrisisFACTS-006-Twitter-33146-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570823629,Twitter,CrisisFACTS-006-Twitter-41307-0,road,,Closed,Closed,stated,fire,,,,,
+1570823998,Twitter,CrisisFACTS-006-Twitter-24524-0,road,I-5,Closed,Closed,stated,fire,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c14-0,road,,Closed,Closed,stated,unknown,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c106-0,road,,Closed,Closed,stated,unknown,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c67-0,shelter,,Full,,,,,,,,Lanark Rec Center
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c78-5,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c27-0,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c17-0,road,I-5,Closed,Closed,stated,fire,NB,,,CA 118,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c9-0,road,CA 118,Closed,Closed,stated,unknown,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c78-2,road,I-5,Uncertain,Closed,hedged,unknown,,,,,
+1570824120,Reddit,CrisisFACTS-006-Reddit-s44-c78-0,road,I-5,Uncertain,Open,hedged,unknown,,,,,
+1570824323,Twitter,CrisisFACTS-006-Twitter-4050-0,road,,Closed,Closed,stated,unknown,,,,,
+1570825012,Twitter,CrisisFACTS-006-Twitter-44446-0,shelter,,Mentioned,,,,,,,,Select Evacuation Center
+1570825253,Twitter,CrisisFACTS-006-Twitter-12700-0,road,,Closed,Closed,stated,fire,,,,,
+1570825433,Twitter,CrisisFACTS-006-Twitter-34471-0,road,,Uncertain,Closed,hedged,fire,,,,,
+1570825541,Twitter,CrisisFACTS-006-Twitter-35623-0,road,,Closed,Closed,stated,fire,,,,,
+1570825833,Twitter,CrisisFACTS-006-Twitter-11765-0,shelter,,Open,,,,,,,,Sylmar Rec Center
+1570827577,Twitter,CrisisFACTS-006-Twitter-10932-0,road,I-210,Closed,Closed,stated,fire,,,,,
+1570827743,Twitter,CrisisFACTS-006-Twitter-23545-0,shelter,,Open,,,,,,,,Van Nuys Rec Center
+1570827743,Twitter,CrisisFACTS-006-Twitter-23545-0,shelter,,Open,,,,,,,,Baloa Rec Center
+1570828313,Twitter,CrisisFACTS-006-Twitter-34065-0,road,,Closed,Closed,stated,fire,,,,,
+1570828352,Twitter,CrisisFACTS-006-Twitter-21401-0,shelter,,Mentioned,,,,,,,,Brandford Rec Center
+1570828352,Twitter,CrisisFACTS-006-Twitter-21401-0,shelter,,Mentioned,,,,,,,,Sherman Oaks Rec Center
+1570829025,Twitter,CrisisFACTS-006-Twitter-29973-0,road,,Closed,Closed,stated,unknown,,,,,
+1570831795,Twitter,CrisisFACTS-006-Twitter-37192-0,road,,Closed,Closed,stated,fire,,,,,
+1570832895,Twitter,CrisisFACTS-006-Twitter-35626-0,road,I-5,Mixed,Mixed,stated,fire,NB,Calgrove Boulevard,I-405,,
+1570832950,Twitter,CrisisFACTS-006-Twitter-49139-0,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570833069,Twitter,CrisisFACTS-006-Twitter-29425-0,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570833069,Twitter,CrisisFACTS-006-Twitter-29425-0,road,I-5,Closed,Closed,stated,unknown,SB,,,,
+1570833286,Twitter,CrisisFACTS-006-Twitter-36785-0,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570833454,Twitter,CrisisFACTS-006-Twitter-40772-0,shelter,,Open,,,,,,,,Lanark Rec. Center
+1570834258,Twitter,CrisisFACTS-006-Twitter-12395-0,road,,Closed,Closed,stated,unknown,,,,,
+1570836606,Twitter,CrisisFACTS-006-Twitter-5516-0,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-12-18,road,CA 118,Mixed,Mixed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-19-7,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570838400,News,CrisisFACTS-006-News-41-3,road,CA 14,Closed,Closed,stated,fire,SOUTHBOUND,,,Newhall Avenue,
+1570838400,News,CrisisFACTS-006-News-15-4,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-15-6,road,ALL,AreaLift,,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-40-3,road,I-210,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-19-12,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-16-20,road,CA 118,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-41-0,road,CA 14,Closed,Closed,stated,fire,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-19-1,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-24-19,road,,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-29-9,road,Sierra Highway,Closed,Closed,stated,unknown,,Newhall Avenue,The Old Road,,
+1570838400,News,CrisisFACTS-006-News-29-3,road,,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-17-13,road,CA 118,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-15-5,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-26-8,road,CA 118,Mixed,Mixed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-24-21,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570838400,News,CrisisFACTS-006-News-14-74,road,,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-41-13,road,,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-29-8,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-29-7,road,CA 118,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-14-78,road,CA 14,Closed,Closed,stated,unknown,SB,Newhall Avenue,,,
+1570838400,News,CrisisFACTS-006-News-16-17,road,I-210,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-41-7,road,I-5,Closed,Closed,stated,fire,NORTHBOUND,,,I-210,
+1570838400,News,CrisisFACTS-006-News-41-1,road,ALL,AreaLift,,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-28-11,shelter,,Open,,,,,,,,Granada Hills Community Center
+1570838400,News,CrisisFACTS-006-News-14-49,shelter,,Mentioned,,,,,,,,Granada Hills Recreation Center
+1570838400,News,CrisisFACTS-006-News-27-7,shelter,,Open,,,,,,,,Sylmar Recreation Center
+1570838400,News,CrisisFACTS-006-News-14-50,shelter,,Open,,,,,,,,Sherman Oaks Rec Center
+1570838400,News,CrisisFACTS-006-News-14-50,shelter,,Open,,,,,,,,Brandford Rec Center
+1570838400,News,CrisisFACTS-006-News-14-3,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-18-7,road,I-210,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1570838400,News,CrisisFACTS-006-News-13-0,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-41-8,road,Foothill Freeway,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1570838400,News,CrisisFACTS-006-News-41-6,road,I-405,Closed,Closed,stated,unknown,NORTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-19-13,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-15-1,road,,Mixed,Mixed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-11-22,road,I-210,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-22-4,road,I-210,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1570838400,News,CrisisFACTS-006-News-19-6,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-19-5,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-19-2,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-10-10,shelter,,Mentioned,,,,,,,,Pierce College Equestrian Center
+1570838400,News,CrisisFACTS-006-News-12-17,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-45-11,shelter,,Mentioned,,,,,,,,Pierce College
+1570838400,News,CrisisFACTS-006-News-45-0,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-46-13,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-48-78,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-48-38,shelter,,Open,,,,,,,,Lanark Recreation Center
+1570838400,News,CrisisFACTS-006-News-48-11,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-48-72,shelter,,Mentioned,,,,,,,,Sylmar Recreation Center
+1570838400,News,CrisisFACTS-006-News-48-72,shelter,,Mentioned,,,,,,,,Granada Hills Rec Center
+1570838400,News,CrisisFACTS-006-News-48-79,road,I-5,Closed,Closed,stated,fire,NB,,,Calgrove Boulevard,
+1570838400,News,CrisisFACTS-006-News-48-12,road,CA 14,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-48-14,road,The Old Road,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-48-56,road,I-5,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,,
+1570838400,News,CrisisFACTS-006-News-48-40,shelter,,Mentioned,,,,,,,,Pierce College
+1570838400,News,CrisisFACTS-006-News-48-90,road,I-210,Closed,Closed,stated,unknown,SOUTHBOUND,,,I-5,
+1570838400,News,CrisisFACTS-006-News-48-21,road,I-5,Closed,Closed,stated,unknown,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-49-14,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-49-18,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-49-23,road,I-5,Closed,Closed,stated,unknown,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-49-16,road,I-5,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,,
+1570838400,News,CrisisFACTS-006-News-49-22,road,CA 14,Closed,Closed,stated,unknown,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-49-3,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-49-17,road,CA 14,Closed,Closed,stated,unknown,,Newhall Avenue,,,
+1570838400,News,CrisisFACTS-006-News-61-51,road,,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-61-25,shelter,,Mentioned,,,,,,,,Pierce College
+1570838400,News,CrisisFACTS-006-News-61-48,road,CA 118,Mixed,Mixed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-61-24,shelter,,Mentioned,,,,,,,,Lanark Recreation Center
+1570838400,News,CrisisFACTS-006-News-61-23,shelter,,Full,,,,,,,,Northridge Recreation Center
+1570838400,News,CrisisFACTS-006-News-61-21,shelter,,Mentioned,,,,,,,,Sylmar Recreation Center
+1570838400,News,CrisisFACTS-006-News-61-21,shelter,,Mentioned,,,,,,,,Mason Recreation Center
+1570838400,News,CrisisFACTS-006-News-61-21,shelter,,Mentioned,,,,,,,,Granada Hills Recreation Center
+1570838400,News,CrisisFACTS-006-News-63-6,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570838400,News,CrisisFACTS-006-News-63-29,shelter,,Full,,,,,,,,Evacuation Center
+1570838400,News,CrisisFACTS-006-News-63-29,shelter,,Full,,,,,,,,Grenada Hills Rec Center
+1570838400,News,CrisisFACTS-006-News-63-20,road,I-5,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-63-0,road,I-5,Open,Open,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-74-10,road,I-5,Closed,Closed,stated,unknown,,,,,
+1570838400,News,CrisisFACTS-006-News-81-31,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-81-12,road,,Closed,Closed,stated,fire,,,,,
+1570838400,News,CrisisFACTS-006-News-83-14,shelter,,Mentioned,,,,,,,,Lanark Recreation Center
+1570838400,News,CrisisFACTS-006-News-83-14,shelter,,Mentioned,,,,,,,,Lanark St Northridge Recreation Center
+1570838400,News,CrisisFACTS-006-News-84-26,road,I-5,Closed,Closed,stated,unknown,,CA 118,Calgrove Boulevard,,
+1570838400,News,CrisisFACTS-006-News-84-2,road,I-5,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-84-24,road,The Old Road,Closed,Closed,stated,fire,,Pico Canyon Road,Sierra Highway,,
+1570838400,News,CrisisFACTS-006-News-84-27,road,CA 118,Closed,Closed,stated,unknown,NORTHBOUND,,,,
+1570838400,News,CrisisFACTS-006-News-86-4,road,I-5,Closed,Closed,stated,unknown,NORTHBOUND,,,Calgrove Boulevard,
+1570839122,Twitter,CrisisFACTS-006-Twitter-32203-0,road,,Closed,Closed,stated,fire,,,,,
+1570839838,Twitter,CrisisFACTS-006-Twitter-39089-0,road,CA 118,Open,Open,stated,fire,,,,,
+1570840050,Twitter,CrisisFACTS-006-Twitter-47061-0,road,I-5,Closed,Closed,stated,fire,SB,,,,
+1570840546,Twitter,CrisisFACTS-006-Twitter-35423-0,road,I-5,Closed,Closed,stated,fire,NB,,,,
+1570840669,Twitter,CrisisFACTS-006-Twitter-2928-0,road,,Closed,Closed,stated,fire,,,,,
+1570843298,Twitter,CrisisFACTS-006-Twitter-44863-0,road,,Closed,Closed,stated,fire,,,,,
+1570843605,Twitter,CrisisFACTS-006-Twitter-17309-0,road,CA 14,Closed,Closed,stated,fire,SB,,,CA 118,
+1570845711,Twitter,CrisisFACTS-006-Twitter-19618-0,road,,Closed,Closed,stated,fire,,,,,
+1570845878,Twitter,CrisisFACTS-006-Twitter-6778-0,road,I-5,Open,Open,stated,unknown,NB,,,,
+1570847469,Twitter,CrisisFACTS-006-Twitter-43927-0,road,,Closed,Closed,stated,fire,,,,,
+1570849189,Twitter,CrisisFACTS-006-Twitter-38662-0,road,,Closed,Closed,stated,fire,,,,,
+1570855889,Twitter,CrisisFACTS-006-Twitter-25801-0,road,I-5,Open,Open,stated,fire,NB,,,,
+1570859286,Twitter,CrisisFACTS-006-Twitter-45953-0,road,,Closed,Closed,stated,fire,,,,,
+1570860417,Twitter,CrisisFACTS-006-Twitter-23231-0,road,,Closed,Closed,stated,fire,,,,,
+1570864325,Twitter,CrisisFACTS-006-Twitter-31711-0,road,,Closed,Closed,stated,fire,,,,,
+1570868904,Twitter,CrisisFACTS-006-Twitter-20870-0,road,I-5,Uncertain,Closed,hedged,fire,,,,,
+1570878115,Twitter,CrisisFACTS-006-Twitter-44350-0,road,,Closed,Closed,stated,fire,,,,,
+1570878882,Twitter,CrisisFACTS-006-Twitter-44575-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1570924800,News,CrisisFACTS-006-News-93-14,road,I-5,Closed,Closed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-95-1,road,I-210,Open,Open,stated,fire,,,,I-5,
+1570924800,News,CrisisFACTS-006-News-92-27,road,,Closed,Closed,stated,unknown,,,,,
+1570924800,News,CrisisFACTS-006-News-93-6,road,I-5,Closed,Closed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-96-1,road,,Open,Open,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-90-1,road,,Mixed,Mixed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-90-52,road,,Mixed,Mixed,stated,unknown,,,,,
+1570924800,News,CrisisFACTS-006-News-90-46,shelter,,Open,,,,,,,,Granada Hills Recreation Center
+1570924800,News,CrisisFACTS-006-News-90-46,shelter,,Open,,,,,,,,Chatsworth St.  Northridge Recreation Center
+1570924800,News,CrisisFACTS-006-News-90-46,shelter,,Open,,,,,,,,Lemarsh St.  Sylmar Recreation Center
+1570924800,News,CrisisFACTS-006-News-94-9,shelter,,Mentioned,,,,,,,,Lanark Recreation Center
+1570924800,News,CrisisFACTS-006-News-94-9,shelter,,Mentioned,,,,,,,,Northridge Recreation Center
+1570924800,News,CrisisFACTS-006-News-94-9,shelter,,Mentioned,,,,,,,,Granada Hills Recreation Center
+1570924800,News,CrisisFACTS-006-News-96-26,road,I-5,Mixed,Mixed,stated,unknown,,,,,
+1570924800,News,CrisisFACTS-006-News-101-9,road,I-5,Closed,Closed,stated,unknown,SOUTHBOUND,,,Valencia Boulevard,
+1570924800,News,CrisisFACTS-006-News-101-4,road,,PartialClosure,Closed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-105-0,road,,Mixed,Mixed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-106-31,shelter,,Mentioned,,,,,,,,Sylmar Recreation Center
+1570924800,News,CrisisFACTS-006-News-109-16,road,,Closed,Closed,stated,fire,,,,,
+1570924800,News,CrisisFACTS-006-News-112-1,road,I-5,Open,Open,stated,fire,,,,,
+1570934092,Twitter,CrisisFACTS-006-Twitter-93-0,road,,Closed,Closed,stated,fire,,,,,
+1570950202,Twitter,CrisisFACTS-006-Twitter-34002-0,road,,Closed,Closed,stated,fire,,,,,
+1570986413,Twitter,CrisisFACTS-006-Twitter-22941-0,road,,Closed,Closed,stated,unknown,,,,,
+1571011200,News,CrisisFACTS-006-News-116-33,road,I-5,Mixed,Mixed,stated,unknown,,,,,
+1571011200,News,CrisisFACTS-006-News-126-9,road,Golden State Freeway,Open,Open,stated,unknown,SOUTHBOUND,,,,
+1571011200,News,CrisisFACTS-006-News-127-20,road,I-5,Closed,Closed,stated,unknown,,,,,

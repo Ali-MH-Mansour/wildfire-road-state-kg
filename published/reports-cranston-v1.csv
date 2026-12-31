@@ -1,0 +1,235 @@
+ts,source_type,stream_id,kind,road,status,raw_status,certainty,cause,direction,from,to,at,shelter
+1532473200,News,CrisisFACTS-002-News-4-25,road,CA 74,Closed,Closed,stated,fire,,Mountain Center,Cranston Station,,
+1532473200,News,CrisisFACTS-002-News-6-10,road,CA 243,Closed,Closed,stated,unknown,SOUTHBOUND,Banning,,,
+1532473200,News,CrisisFACTS-002-News-6-5,road,CA 74,Closed,Closed,stated,unknown,,,,,
+1532473200,News,CrisisFACTS-002-News-5-63,road,CA 74,Closed,Closed,stated,fire,,Cranston Station,Lake Hemet,,
+1532473200,News,CrisisFACTS-002-News-6-28,road,CA 74,Closed,Closed,stated,unknown,BOTH DIRECTIONS,Mountain Center,Cranston Station,,
+1532473200,News,CrisisFACTS-002-News-5-66,shelter,,Mentioned,,,,,,,,Banning High School
+1532473200,News,CrisisFACTS-002-News-6-19,road,CA 243,Closed,Closed,stated,unknown,,,,,
+1532473200,News,CrisisFACTS-002-News-6-17,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532473200,News,CrisisFACTS-002-News-4-19,shelter,,Open,,,,,,,,Banning High School
+1532473200,News,CrisisFACTS-002-News-6-12,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532473200,News,CrisisFACTS-002-News-6-14,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532473200,News,CrisisFACTS-002-News-9-8,road,CA 243,Closed,Closed,stated,unknown,,,,,
+1532473200,News,CrisisFACTS-002-News-4-26,road,CA 243,Closed,Closed,stated,unknown,,Pine Cove,Mountain Center,,
+1532473594,Twitter,CrisisFACTS-002-Twitter-43612-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532489623,Twitter,CrisisFACTS-002-Twitter-44083-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1532519919,News,CrisisFACTS-002-News-11-16,shelter,,Mentioned,,,,,,,,Banning High School
+1532545108,News,CrisisFACTS-002-News-12-15,shelter,,Mentioned,,,,,,,,Banning High School
+1532545108,News,CrisisFACTS-002-News-12-34,road,CA 74,Closed,Closed,stated,unknown,,Hemet,CA 243,,
+1532545108,News,CrisisFACTS-002-News-12-53,road,CA 74,Closed,Closed,stated,fire,,Cranston Station,Lake Hemet,,
+1532545131,Twitter,CrisisFACTS-002-Twitter-2251-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1532545727,Twitter,CrisisFACTS-002-Twitter-41765-0,road,CA 74,Closed,Closed,stated,fire,,Mountain Center,Cranston Station,,
+1532553311,Twitter,CrisisFACTS-002-Twitter-21361-0,road,,Open,Open,stated,other,,,,,
+1532553833,Twitter,CrisisFACTS-002-Twitter-3885-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532553858,Twitter,CrisisFACTS-002-Twitter-39185-0,road,CA 74,Closed,Closed,stated,fire,,Mountain Center,Pine Cove,,
+1532554598,Twitter,CrisisFACTS-002-Twitter-43979-0,road,CA 243,Closed,Closed,stated,fire,,,,,
+1532554610,Twitter,CrisisFACTS-002-Twitter-31673-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532554697,News,CrisisFACTS-002-News-15-5,road,CA 74,Closed,Closed,stated,fire,,Cranston Station,Lake Hemet,,
+1532554697,News,CrisisFACTS-002-News-15-7,shelter,,Mentioned,,,,,,,,Banning High School
+1532554697,News,CrisisFACTS-002-News-15-7,shelter,,Mentioned,,,,,,,,San Jacinto High School
+1532554697,News,CrisisFACTS-002-News-15-6,shelter,,Mentioned,,,,,,,,Banning High School
+1532555673,Twitter,CrisisFACTS-002-Twitter-14213-0,shelter,,Open,,,,,,,,Banning High School
+1532556206,Twitter,CrisisFACTS-002-Twitter-10932-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532556426,Twitter,CrisisFACTS-002-Twitter-9814-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1532556426,Twitter,CrisisFACTS-002-Twitter-9814-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532556447,Twitter,CrisisFACTS-002-Twitter-18064-0,road,CA 74,Closed,Closed,stated,fire,,,,Idyllwild,
+1532558867,Twitter,CrisisFACTS-002-Twitter-47754-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532559600,News,CrisisFACTS-002-News-16-192,road,,Closed,Closed,stated,fire,,,,,
+1532559600,News,CrisisFACTS-002-News-16-194,road,,Closed,Closed,stated,unknown,,,,,
+1532559600,News,CrisisFACTS-002-News-16-195,road,,Closed,Closed,stated,unknown,,,,,
+1532559600,News,CrisisFACTS-002-News-16-193,road,,Closed,Closed,stated,unknown,,,,,
+1532559600,News,CrisisFACTS-002-News-19-7,road,CA 243,Closed,Closed,stated,unknown,,Saunders Meadow Road,CA 74,,
+1532559600,News,CrisisFACTS-002-News-16-12,shelter,,Open,,,,,,,,Shasta Dam Visitor Center
+1532559600,News,CrisisFACTS-002-News-16-69,shelter,,Mentioned,,,,,,,,Shasta High School
+1532559600,News,CrisisFACTS-002-News-16-69,shelter,,Mentioned,,,,,,,,Shasta College
+1532559600,News,CrisisFACTS-002-News-23-9,shelter,,Open,,,,,,,,Banning High School
+1532559600,News,CrisisFACTS-002-News-16-68,shelter,,Mentioned,,,,,,,,Shasta College
+1532559600,News,CrisisFACTS-002-News-16-40,shelter,,Open,,,,,,,,Shasta College
+1532559600,News,CrisisFACTS-002-News-16-40,shelter,,Open,,,,,,,,Weaverville Elementary
+1532559600,News,CrisisFACTS-002-News-21-44,shelter,,Open,,,,,,,,Banning High School
+1532559600,News,CrisisFACTS-002-News-17-123,shelter,,Mentioned,,,,,,,,Rolling Hills Casino
+1532559600,News,CrisisFACTS-002-News-16-191,shelter,,Mentioned,,,,,,,,Shasta High School
+1532560673,Twitter,CrisisFACTS-002-Twitter-18387-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532562009,Twitter,CrisisFACTS-002-Twitter-6742-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532562863,Twitter,CrisisFACTS-002-Twitter-6670-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532562927,Twitter,CrisisFACTS-002-Twitter-16514-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532565705,Twitter,CrisisFACTS-002-Twitter-11254-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532566047,Twitter,CrisisFACTS-002-Twitter-48709-0,road,CA 74,Closed,Closed,stated,fire,,Cranston Station,Mountain Center,,
+1532566866,Twitter,CrisisFACTS-002-Twitter-12361-0,shelter,,Open,,,,,,,,Banning High School
+1532570706,Twitter,CrisisFACTS-002-Twitter-48652-0,shelter,,Mentioned,,,,,,,,CranstonFire Evacuation Center
+1532592241,News,CrisisFACTS-002-News-29-12,road,CA 74,Closed,Closed,stated,unknown,,Lake Hemet,CA 243,,
+1532592241,News,CrisisFACTS-002-News-29-13,shelter,,Open,,,,,,,,Banning High School
+1532620474,Twitter,CrisisFACTS-002-Twitter-9821-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532621390,Twitter,CrisisFACTS-002-Twitter-27146-0,road,CA 74,Closed,Closed,stated,fire,,,,Hemet,
+1532626412,Twitter,CrisisFACTS-002-Twitter-30313-0,road,,Closed,Closed,stated,fire,,,,,
+1532632169,Twitter,CrisisFACTS-002-Twitter-23406-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532639505,Twitter,CrisisFACTS-002-Twitter-12108-0,road,Vernon Avenue,PartialClosure,Closed,stated,other,SB,,,,
+1532639576,Twitter,CrisisFACTS-002-Twitter-8570-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1532639611,Twitter,CrisisFACTS-002-Twitter-10356-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1532640502,Twitter,CrisisFACTS-002-Twitter-32712-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532640970,Twitter,CrisisFACTS-002-Twitter-9000-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532644851,Twitter,CrisisFACTS-002-Twitter-30452-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532645025,Twitter,CrisisFACTS-002-Twitter-44484-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532646000,News,CrisisFACTS-002-News-32-52,road,,Closed,Closed,stated,fire,,,,,
+1532646699,Twitter,CrisisFACTS-002-Twitter-28431-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532647851,Twitter,CrisisFACTS-002-Twitter-13813-0,shelter,,Mentioned,,,,,,,,Call Shasta High School
+1532653459,Twitter,CrisisFACTS-002-Twitter-20445-0,road,,PartialClosure,Closed,stated,other,,,,,
+1532657029,Twitter,CrisisFACTS-002-Twitter-18472-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532659719,Twitter,CrisisFACTS-002-Twitter-3223-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532659719,Twitter,CrisisFACTS-002-Twitter-3223-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532659871,Twitter,CrisisFACTS-002-Twitter-21868-0,road,,Open,Open,stated,fire,,,,,
+1532660056,Twitter,CrisisFACTS-002-Twitter-34279-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532660056,Twitter,CrisisFACTS-002-Twitter-34279-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532660176,Twitter,CrisisFACTS-002-Twitter-18287-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532660176,Twitter,CrisisFACTS-002-Twitter-18287-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532662224,Twitter,CrisisFACTS-002-Twitter-33429-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532662224,Twitter,CrisisFACTS-002-Twitter-33429-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532662228,Twitter,CrisisFACTS-002-Twitter-17074-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532662228,Twitter,CrisisFACTS-002-Twitter-17074-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532662291,Twitter,CrisisFACTS-002-Twitter-4101-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532662639,Twitter,CrisisFACTS-002-Twitter-21154-0,shelter,,Open,,,,,,,,Shasta College
+1532665024,Twitter,CrisisFACTS-002-Twitter-5769-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532665024,Twitter,CrisisFACTS-002-Twitter-5769-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532666069,Twitter,CrisisFACTS-002-Twitter-22913-0,shelter,,Closed,,,,,,,,Shasta High School
+1532666412,Twitter,CrisisFACTS-002-Twitter-41656-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1532667371,Twitter,CrisisFACTS-002-Twitter-5837-0,shelter,,Open,,,,,,,,Shasta College
+1532668217,Twitter,CrisisFACTS-002-Twitter-43506-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532668786,Twitter,CrisisFACTS-002-Twitter-28130-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532670711,Twitter,CrisisFACTS-002-Twitter-26252-0,shelter,,Mentioned,,,,,,,,Shasta Community College
+1532670871,Twitter,CrisisFACTS-002-Twitter-32719-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532672512,Twitter,CrisisFACTS-002-Twitter-1504-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532672670,Twitter,CrisisFACTS-002-Twitter-18536-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532673063,Twitter,CrisisFACTS-002-Twitter-3104-0,shelter,,Open,,,,,,,,Rolling Hills Casino
+1532673063,Twitter,CrisisFACTS-002-Twitter-3104-0,shelter,,Open,,,,,,,,Shasta College
+1532674068,Twitter,CrisisFACTS-002-Twitter-15315-0,shelter,,Open,,,,,,,,Evacuation Center
+1532674068,Twitter,CrisisFACTS-002-Twitter-15315-0,shelter,,Open,,,,,,,,Shasta College
+1532674068,Twitter,CrisisFACTS-002-Twitter-15315-0,shelter,,Open,,,,,,,,Rolling Hill Casino
+1532674090,Twitter,CrisisFACTS-002-Twitter-893-0,shelter,,Open,,,,,,,,Evacuation Center
+1532674090,Twitter,CrisisFACTS-002-Twitter-893-0,shelter,,Open,,,,,,,,Shasta College
+1532674090,Twitter,CrisisFACTS-002-Twitter-893-0,shelter,,Open,,,,,,,,Rolling Hill Casino
+1532674203,Twitter,CrisisFACTS-002-Twitter-6685-0,shelter,,Open,,,,,,,,Shasta College
+1532676686,Twitter,CrisisFACTS-002-Twitter-13366-0,shelter,,Open,,,,,,,,Shasta College
+1532678053,Twitter,CrisisFACTS-002-Twitter-32263-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532679574,Twitter,CrisisFACTS-002-Twitter-13097-0,shelter,,Full,,,,,,,,Shasta College
+1532682851,Twitter,CrisisFACTS-002-Twitter-7622-0,shelter,,Mentioned,,,,,,,,Rolling Hills Casino. Shasta College. Weaverville Elementary
+1532688140,Twitter,CrisisFACTS-002-Twitter-13098-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532689356,Twitter,CrisisFACTS-002-Twitter-36799-0,shelter,,Open,,,,,,,,Shasta College
+1532689356,Twitter,CrisisFACTS-002-Twitter-36799-0,shelter,,Open,,,,,,,,Cross Point Community Church
+1532689356,Twitter,CrisisFACTS-002-Twitter-36799-0,shelter,,Open,,,,,,,,Weaverville Elementary
+1532691070,Twitter,CrisisFACTS-002-Twitter-30190-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532693060,Twitter,CrisisFACTS-002-Twitter-12960-0,shelter,,Open,,,,,,,,CarrFire Evacuation Center
+1532693060,Twitter,CrisisFACTS-002-Twitter-12960-0,shelter,,Open,,,,,,,,Weaverville Elementary
+1532693060,Twitter,CrisisFACTS-002-Twitter-12960-0,shelter,,Open,,,,,,,,Shasta College
+1532693060,Twitter,CrisisFACTS-002-Twitter-12960-0,shelter,,Open,,,,,,,,Crosspoint Community Church
+1532698559,Twitter,CrisisFACTS-002-Twitter-7750-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532698718,Twitter,CrisisFACTS-002-Twitter-22092-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532698956,Twitter,CrisisFACTS-002-Twitter-36121-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532704513,Twitter,CrisisFACTS-002-Twitter-34920-0,shelter,,Mentioned,,,,,,,,Shasta High School
+1532704513,Twitter,CrisisFACTS-002-Twitter-34920-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532704701,Twitter,CrisisFACTS-002-Twitter-23209-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532709124,Twitter,CrisisFACTS-002-Twitter-162-0,road,CA 243,Closed,Closed,stated,fire,,,,Marion Ridge Drive,
+1532709139,Twitter,CrisisFACTS-002-Twitter-227-0,road,CA 243,Closed,Closed,stated,fire,,,,Marion Ridge Drive,
+1532709628,Twitter,CrisisFACTS-002-Twitter-14964-0,shelter,,Mentioned,,,,,,,,Shasta Community College
+1532710364,Twitter,CrisisFACTS-002-Twitter-4844-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532710713,Twitter,CrisisFACTS-002-Twitter-22384-0,shelter,,Open,,,,,,,,Shasta College
+1532710713,Twitter,CrisisFACTS-002-Twitter-22384-0,shelter,,Open,,,,,,,,Old Oregon Trail  Grace Baptist Church
+1532710742,Twitter,CrisisFACTS-002-Twitter-46635-0,shelter,,Open,,,,,,,,Shasta College
+1532710742,Twitter,CrisisFACTS-002-Twitter-46635-0,shelter,,Open,,,,,,,,Old Oregon Trail  Grace Baptist Church
+1532711075,News,CrisisFACTS-002-News-44-40,shelter,,Mentioned,,,,,,,,Shasta College
+1532711075,News,CrisisFACTS-002-News-44-40,shelter,,Mentioned,,,,,,,,Weaverville Elementary
+1532713064,Twitter,CrisisFACTS-002-Twitter-13630-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532713113,Twitter,CrisisFACTS-002-Twitter-1371-0,shelter,,Mentioned,,,,,,,,Shasta Community College
+1532713594,Twitter,CrisisFACTS-002-Twitter-19496-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532716753,Twitter,CrisisFACTS-002-Twitter-7752-0,shelter,,Open,,,,,,,,Shasta College
+1532716753,Twitter,CrisisFACTS-002-Twitter-7752-0,shelter,,Open,,,,,,,,Old Oregon Trail  Grace Baptist Church
+1532719069,Twitter,CrisisFACTS-002-Twitter-27301-0,shelter,,Open,,,,,,,,Carr Fire Evacuation Center
+1532720128,Twitter,CrisisFACTS-002-Twitter-42401-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532723066,Twitter,CrisisFACTS-002-Twitter-35999-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532726743,News,CrisisFACTS-002-News-47-24,shelter,,Open,,,,,,,,Shasta College
+1532726743,News,CrisisFACTS-002-News-47-103,shelter,,Mentioned,,,,,,,,Crosswalk Community Church
+1532726743,News,CrisisFACTS-002-News-47-81,road,,Open,Open,stated,fire,,,,,
+1532726743,News,CrisisFACTS-002-News-47-81,shelter,,Open,,,,,,,,Josephine County Fairgrounds
+1532726743,News,CrisisFACTS-002-News-47-61,road,,Open,Open,stated,fire,,,,,
+1532726743,News,CrisisFACTS-002-News-47-38,road,,Open,Open,stated,fire,,,,,
+1532726743,News,CrisisFACTS-002-News-47-25,shelter,,Open,,,,,,,,Large Animal Evacuation Center
+1532726743,News,CrisisFACTS-002-News-47-25,shelter,,Open,,,,,,,,Tehama County Fairgrounds
+1532726743,News,CrisisFACTS-002-News-47-79,shelter,,Mentioned,,,,,,,,Grants Pass High School
+1532726743,News,CrisisFACTS-002-News-47-76,shelter,,Open,,,,,,,,Grants Pass High School
+1532726743,News,CrisisFACTS-002-News-47-41,shelter,,Open,,,,,,,,Banning High School
+1532726743,News,CrisisFACTS-002-News-47-68,shelter,,Open,,,,,,,,Mariposa Elementary
+1532726743,News,CrisisFACTS-002-News-47-65,road,,Closed,Closed,stated,fire,,,,,
+1532729449,Twitter,CrisisFACTS-002-Twitter-36664-0,shelter,,Mentioned,,,,,,,,Shasta College Evacuation Center
+1532729886,Twitter,CrisisFACTS-002-Twitter-19136-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1532732400,News,CrisisFACTS-002-News-48-157,road,,Closed,Closed,stated,unknown,,,,,
+1532732400,News,CrisisFACTS-002-News-48-99,shelter,,Mentioned,,,,,,,,Shasta College
+1532732400,News,CrisisFACTS-002-News-48-156,road,,Closed,Closed,stated,unknown,,,,,
+1532732400,News,CrisisFACTS-002-News-48-97,shelter,,Mentioned,,,,,,,,Shasta College
+1532732400,News,CrisisFACTS-002-News-48-114,road,,Closed,Closed,stated,unknown,,,,,
+1532732400,News,CrisisFACTS-002-News-48-14,shelter,,Mentioned,,,,,,,,Weaverville Elementary
+1532732400,News,CrisisFACTS-002-News-48-14,shelter,,Mentioned,,,,,,,,Trinity High School
+1532732400,News,CrisisFACTS-002-News-48-98,shelter,,Open,,,,,,,,Shasta College
+1532732400,News,CrisisFACTS-002-News-48-98,shelter,,Open,,,,,,,,Grace Baptist Church
+1532733636,Twitter,CrisisFACTS-002-Twitter-41547-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532746526,Twitter,CrisisFACTS-002-Twitter-31232-0,road,ALL,AreaLift,,stated,fire,,,,,
+1532747428,Twitter,CrisisFACTS-002-Twitter-959-0,road,,Closed,Closed,stated,other,,,,,
+1532752189,Twitter,CrisisFACTS-002-Twitter-48014-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532757344,Twitter,CrisisFACTS-002-Twitter-15919-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532767562,Twitter,CrisisFACTS-002-Twitter-48197-0,shelter,,Full,,,,,,,,Shasta College
+1532775305,Twitter,CrisisFACTS-002-Twitter-38286-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532794962,Twitter,CrisisFACTS-002-Twitter-47038-0,shelter,,Mentioned,,,,,,,,HavenHumane Fire Evacuation Center
+1532795214,Twitter,CrisisFACTS-002-Twitter-47180-0,shelter,,Full,,,,,,,,Shasta College Emergency Evacuation Center
+1532795214,Twitter,CrisisFACTS-002-Twitter-47180-0,shelter,,Full,,,,,,,,The Shasta College Evacuation Center
+1532797919,Twitter,CrisisFACTS-002-Twitter-1443-0,shelter,,Mentioned,,,,,,,,RollingHills Casino
+1532798721,Twitter,CrisisFACTS-002-Twitter-49182-0,shelter,,Closed,,,,,,,,Shasta College
+1532798834,Twitter,CrisisFACTS-002-Twitter-16596-0,shelter,,Full,,,,,,,,CarrFire Shasta College
+1532798834,Twitter,CrisisFACTS-002-Twitter-16596-0,shelter,,Full,,,,,,,,Crosspointe Church
+1532799054,Twitter,CrisisFACTS-002-Twitter-1383-0,shelter,,Closed,,,,,,,,Shasta College Evacuation Center
+1532799808,Twitter,CrisisFACTS-002-Twitter-32075-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532800626,Twitter,CrisisFACTS-002-Twitter-19432-0,shelter,,Closed,,,,,,,,Shasta College
+1532800752,Twitter,CrisisFACTS-002-Twitter-21209-0,shelter,,Closed,,,,,,,,The Shasta College
+1532800786,Twitter,CrisisFACTS-002-Twitter-6771-0,shelter,,Mentioned,,,,,,,,Simpson College
+1532802735,Twitter,CrisisFACTS-002-Twitter-16003-0,shelter,,Full,,,,,,,,Shasta College
+1532802735,Twitter,CrisisFACTS-002-Twitter-16003-0,shelter,,Full,,,,,,,,Crosspointe Church
+1532803525,Twitter,CrisisFACTS-002-Twitter-26857-0,shelter,,Open,,,,,,,,HappyValley  New Evacuation Center
+1532803525,Twitter,CrisisFACTS-002-Twitter-26857-0,shelter,,Open,,,,,,,,Simpson College
+1532803571,Twitter,CrisisFACTS-002-Twitter-10246-0,shelter,,Full,,,,,,,,Shasta Community College
+1532804509,Twitter,CrisisFACTS-002-Twitter-1034-0,shelter,,Full,,,,,,,,Shasta College
+1532805977,Twitter,CrisisFACTS-002-Twitter-42352-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532807038,Twitter,CrisisFACTS-002-Twitter-1783-0,shelter,,Closed,,,,,,,,Shasta College
+1532807300,Twitter,CrisisFACTS-002-Twitter-37014-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532807300,Twitter,CrisisFACTS-002-Twitter-37014-0,shelter,,Mentioned,,,,,,,,Rolling Hills Casino
+1532807637,Twitter,CrisisFACTS-002-Twitter-31750-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532809880,Twitter,CrisisFACTS-002-Twitter-26526-0,shelter,,Mentioned,,,,,,,,EVACUATION CENTERS Shasta College
+1532809880,Twitter,CrisisFACTS-002-Twitter-26526-0,shelter,,Mentioned,,,,,,,,Simpson College
+1532811326,Twitter,CrisisFACTS-002-Twitter-36528-0,shelter,,Closed,,,,,,,,Shasta College
+1532811649,Twitter,CrisisFACTS-002-Twitter-48256-0,road,,Closed,Closed,stated,fire,,,,,
+1532812818,Twitter,CrisisFACTS-002-Twitter-2725-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1532816815,Twitter,CrisisFACTS-002-Twitter-40542-0,shelter,,Mentioned,,,,,,,,CarrFire Shasta College Evacuation Center
+1532817403,Twitter,CrisisFACTS-002-Twitter-42781-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1532818800,News,CrisisFACTS-002-News-60-3,road,CA 74,Closed,Closed,stated,unknown,,,,,
+1532818800,News,CrisisFACTS-002-News-59-18,shelter,,Mentioned,,,,,,,,Simpson College
+1532821182,Twitter,CrisisFACTS-002-Twitter-16597-0,shelter,,Mentioned,,,,,,,,CarrFire Haven Humane Fire Evacuation Center
+1532821555,Twitter,CrisisFACTS-002-Twitter-40849-0,shelter,,Mentioned,,,,,,,,Shasta College Evacuation Center
+1532823699,Twitter,CrisisFACTS-002-Twitter-15055-0,shelter,,Full,,,,,,,,Shasta Community College
+1532825150,Twitter,CrisisFACTS-002-Twitter-35868-0,shelter,,Mentioned,,,,,,,,Pet Evacuation Center
+1532825955,Twitter,CrisisFACTS-002-Twitter-16005-0,shelter,,Mentioned,,,,,,,,HavenHumane Fire Evacuation Center
+1532830850,Twitter,CrisisFACTS-002-Twitter-20265-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532832192,Twitter,CrisisFACTS-002-Twitter-37369-0,road,,Open,Open,stated,fire,,,,,
+1532833259,Twitter,CrisisFACTS-002-Twitter-29212-0,road,,Open,Open,stated,fire,,,,,
+1532834612,Twitter,CrisisFACTS-002-Twitter-5922-0,shelter,,Mentioned,,,,,,,,Shasta Community College
+1532844427,Twitter,CrisisFACTS-002-Twitter-33769-0,shelter,,Closed,,,,,,,,Shasta College
+1532846553,Twitter,CrisisFACTS-002-Twitter-1527-0,shelter,,Mentioned,,,,,,,,Haven Humane Fire Evacuation Center
+1532861320,Twitter,CrisisFACTS-002-Twitter-20267-0,shelter,,Full,,,,,,,,Shasta College
+1532873070,Twitter,CrisisFACTS-002-Twitter-43841-0,shelter,,Mentioned,,,,,,,,CarrFire Shasta College
+1532882865,Twitter,CrisisFACTS-002-Twitter-26864-0,road,,Open,Open,stated,fire,,,,,
+1532885043,Twitter,CrisisFACTS-002-Twitter-34481-0,road,CA 74,Closed,Closed,stated,fire,,,,,
+1532889246,Twitter,CrisisFACTS-002-Twitter-2540-0,road,CA 74,Closed,Closed,stated,fire,,Borco Street,,,
+1532889256,Twitter,CrisisFACTS-002-Twitter-35642-0,road,CA 74,Closed,Closed,stated,fire,,Borco Street,,,
+1532890607,Twitter,CrisisFACTS-002-Twitter-46920-0,road,,Closed,Closed,stated,fire,,,,,
+1532893372,Twitter,CrisisFACTS-002-Twitter-40659-0,road,,Closed,Closed,stated,unknown,,,,,
+1532893508,Twitter,CrisisFACTS-002-Twitter-13770-0,road,,Open,Open,stated,fire,,,,,
+1532894286,Twitter,CrisisFACTS-002-Twitter-22941-0,shelter,,Mentioned,,,,,,,,Banning High School
+1532903620,Twitter,CrisisFACTS-002-Twitter-14119-0,shelter,,Mentioned,,,,,,,,Shasta College
+1532903620,Twitter,CrisisFACTS-002-Twitter-14119-0,shelter,,Mentioned,,,,,,,,CrossPointe Community Church
+1532903620,Twitter,CrisisFACTS-002-Twitter-14119-0,shelter,,Mentioned,,,,,,,,Simpson College

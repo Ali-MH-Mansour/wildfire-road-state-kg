@@ -1,0 +1,1202 @@
+{
+ "lifts_dropped_by_the_scope_test": {
+  "lilac": 0,
+  "saddleridge": 0,
+  "cranston": 1
+ },
+ "lifts": [
+  "[message text removed]"
+ ],
+ "located": {
+  "v1": {
+   "unknown-road": 38,
+   "none": 19,
+   "segment": 11,
+   "unresolved": 4,
+   "at": 1
+  },
+  "v2": {
+   "unknown-road": 68,
+   "none": 20,
+   "segment": 14,
+   "unresolved": 4,
+   "at": 1
+  },
+  "read": {
+   "none": 23,
+   "segment": 12,
+   "at": 1
+  },
+  "v2-ownlift": {
+   "unknown-road": 67,
+   "none": 20,
+   "segment": 14,
+   "unresolved": 4,
+   "at": 1
+  }
+ },
+ "reference": [
+  {
+   "id": "Q1",
+   "edges": 4,
+   "km": 34.8
+  },
+  {
+   "id": "Q2",
+   "edges": 2,
+   "km": 13.1
+  },
+  {
+   "id": "Q3",
+   "edges": 2,
+   "km": 14.8
+  },
+  {
+   "id": "Q4",
+   "edges": 2,
+   "km": 12.2
+  },
+  {
+   "id": "Q5",
+   "edges": 22,
+   "km": 24.2
+  },
+  {
+   "id": "Q6",
+   "edges": 9,
+   "km": 35.4
+  },
+  {
+   "id": "Q7",
+   "edges": 9,
+   "km": 35.4
+  }
+ ],
+ "hours": 104,
+ "scored": {
+  "closed": 491,
+  "open": 72
+ },
+ "results": {
+  "S0-v1": {
+   "stretch": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 491,
+    "tn": 72,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "edge": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4291,
+    "tn": 194,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "timeline": {
+    "Q1": "o.mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S1-v1": {
+   "stretch": {
+    "tp": 491,
+    "fp": 72,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.872,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.932,
+    "mcc": null
+   },
+   "edge": {
+    "tp": 4291,
+    "fp": 194,
+    "fn": 0,
+    "tn": 0,
+    "precision": 0.957,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.978,
+    "mcc": null
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCCCCCCCCCCCCCCCCCC.......",
+    "Q4": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCC..................xxxxx",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "xxx...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S2-v1": {
+   "stretch": {
+    "tp": 304,
+    "fp": 3,
+    "fn": 187,
+    "tn": 69,
+    "precision": 0.99,
+    "recall": 0.619,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.789,
+    "f1": 0.762,
+    "mcc": 0.387
+   },
+   "edge": {
+    "tp": 2832,
+    "fp": 28,
+    "fn": 1459,
+    "tn": 166,
+    "precision": 0.99,
+    "recall": 0.66,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.758,
+    "f1": 0.792,
+    "mcc": 0.218
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-v1": {
+   "stretch": {
+    "tp": 163,
+    "fp": 3,
+    "fn": 328,
+    "tn": 69,
+    "precision": 0.982,
+    "recall": 0.332,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.645,
+    "f1": 0.496,
+    "mcc": 0.213
+   },
+   "edge": {
+    "tp": 1516,
+    "fp": 28,
+    "fn": 2775,
+    "tn": 166,
+    "precision": 0.982,
+    "recall": 0.353,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.604,
+    "f1": 0.52,
+    "mcc": 0.089
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-direction-v1": {
+   "stretch": {
+    "tp": 163,
+    "fp": 3,
+    "fn": 328,
+    "tn": 69,
+    "precision": 0.982,
+    "recall": 0.332,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.645,
+    "f1": 0.496,
+    "mcc": 0.213
+   },
+   "edge": {
+    "tp": 1516,
+    "fp": 28,
+    "fn": 2775,
+    "tn": 166,
+    "precision": 0.982,
+    "recall": 0.353,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.604,
+    "f1": 0.52,
+    "mcc": 0.089
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-statuses-v1": {
+   "stretch": {
+    "tp": 163,
+    "fp": 3,
+    "fn": 328,
+    "tn": 69,
+    "precision": 0.982,
+    "recall": 0.332,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.645,
+    "f1": 0.496,
+    "mcc": 0.213
+   },
+   "edge": {
+    "tp": 1516,
+    "fp": 28,
+    "fn": 2775,
+    "tn": 166,
+    "precision": 0.982,
+    "recall": 0.353,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.604,
+    "f1": 0.52,
+    "mcc": 0.089
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-certainty-v1": {
+   "stretch": {
+    "tp": 163,
+    "fp": 3,
+    "fn": 328,
+    "tn": 69,
+    "precision": 0.982,
+    "recall": 0.332,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.645,
+    "f1": 0.496,
+    "mcc": 0.213
+   },
+   "edge": {
+    "tp": 1516,
+    "fp": 28,
+    "fn": 2775,
+    "tn": 166,
+    "precision": 0.982,
+    "recall": 0.353,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.604,
+    "f1": 0.52,
+    "mcc": 0.089
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-lift-v1": {
+   "stretch": {
+    "tp": 304,
+    "fp": 3,
+    "fn": 187,
+    "tn": 69,
+    "precision": 0.99,
+    "recall": 0.619,
+    "specificity": 0.958,
+    "balanced_accuracy": 0.789,
+    "f1": 0.762,
+    "mcc": 0.387
+   },
+   "edge": {
+    "tp": 2832,
+    "fp": 28,
+    "fn": 1459,
+    "tn": 166,
+    "precision": 0.99,
+    "recall": 0.66,
+    "specificity": 0.856,
+    "balanced_accuracy": 0.758,
+    "f1": 0.792,
+    "mcc": 0.218
+   },
+   "timeline": {
+    "Q1": "x.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "x..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S0-v2": {
+   "stretch": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 491,
+    "tn": 72,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "edge": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4291,
+    "tn": 194,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "timeline": {
+    "Q1": "o.mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S1-v2": {
+   "stretch": {
+    "tp": 489,
+    "fp": 61,
+    "fn": 2,
+    "tn": 11,
+    "precision": 0.889,
+    "recall": 0.996,
+    "specificity": 0.153,
+    "balanced_accuracy": 0.574,
+    "f1": 0.939,
+    "mcc": 0.331
+   },
+   "edge": {
+    "tp": 4260,
+    "fp": 122,
+    "fn": 31,
+    "tn": 72,
+    "precision": 0.972,
+    "recall": 0.993,
+    "specificity": 0.371,
+    "balanced_accuracy": 0.682,
+    "f1": 0.982,
+    "mcc": 0.494
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCCCCCCCCCCCCCCCCCC.......",
+    "Q4": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCC..................xxxxx",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S2-v2": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-v2": {
+   "stretch": {
+    "tp": 157,
+    "fp": 0,
+    "fn": 334,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.32,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.66,
+    "f1": 0.485,
+    "mcc": 0.238
+   },
+   "edge": {
+    "tp": 1444,
+    "fp": 0,
+    "fn": 2847,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.337,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.668,
+    "f1": 0.504,
+    "mcc": 0.147
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-direction-v2": {
+   "stretch": {
+    "tp": 157,
+    "fp": 0,
+    "fn": 334,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.32,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.66,
+    "f1": 0.485,
+    "mcc": 0.238
+   },
+   "edge": {
+    "tp": 1444,
+    "fp": 0,
+    "fn": 2847,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.337,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.668,
+    "f1": 0.504,
+    "mcc": 0.147
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-statuses-v2": {
+   "stretch": {
+    "tp": 157,
+    "fp": 0,
+    "fn": 334,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.32,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.66,
+    "f1": 0.485,
+    "mcc": 0.238
+   },
+   "edge": {
+    "tp": 1444,
+    "fp": 0,
+    "fn": 2847,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.337,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.668,
+    "f1": 0.504,
+    "mcc": 0.147
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-certainty-v2": {
+   "stretch": {
+    "tp": 157,
+    "fp": 0,
+    "fn": 334,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.32,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.66,
+    "f1": 0.485,
+    "mcc": 0.238
+   },
+   "edge": {
+    "tp": 1444,
+    "fp": 0,
+    "fn": 2847,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.337,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.668,
+    "f1": 0.504,
+    "mcc": 0.147
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-lift-v2": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S0-v2-ownlift": {
+   "stretch": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 491,
+    "tn": 72,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "edge": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4291,
+    "tn": 194,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "timeline": {
+    "Q1": "o.mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S1-v2-ownlift": {
+   "stretch": {
+    "tp": 489,
+    "fp": 61,
+    "fn": 2,
+    "tn": 11,
+    "precision": 0.889,
+    "recall": 0.996,
+    "specificity": 0.153,
+    "balanced_accuracy": 0.574,
+    "f1": 0.939,
+    "mcc": 0.331
+   },
+   "edge": {
+    "tp": 4260,
+    "fp": 122,
+    "fn": 31,
+    "tn": 72,
+    "precision": 0.972,
+    "recall": 0.993,
+    "specificity": 0.371,
+    "balanced_accuracy": 0.682,
+    "f1": 0.982,
+    "mcc": 0.494
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCCCCCCCCCCCCCCCCCC.......",
+    "Q4": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCC..................xxxxx",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S2-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-direction-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-statuses-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-certainty-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S4-lift-v2-ownlift": {
+   "stretch": {
+    "tp": 298,
+    "fp": 0,
+    "fn": 193,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.607,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.803,
+    "f1": 0.755,
+    "mcc": 0.406
+   },
+   "edge": {
+    "tp": 2760,
+    "fp": 0,
+    "fn": 1531,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.643,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.822,
+    "f1": 0.783,
+    "mcc": 0.269
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S0-read": {
+   "stretch": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 491,
+    "tn": 72,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "edge": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4291,
+    "tn": 194,
+    "precision": null,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "mcc": null
+   },
+   "timeline": {
+    "Q1": "o.mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q2": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm.........."
+   }
+  },
+  "S1-read": {
+   "stretch": {
+    "tp": 491,
+    "fp": 62,
+    "fn": 0,
+    "tn": 10,
+    "precision": 0.888,
+    "recall": 1.0,
+    "specificity": 0.139,
+    "balanced_accuracy": 0.569,
+    "f1": 0.941,
+    "mcc": 0.351
+   },
+   "edge": {
+    "tp": 4291,
+    "fp": 131,
+    "fn": 0,
+    "tn": 63,
+    "precision": 0.97,
+    "recall": 1.0,
+    "specificity": 0.325,
+    "balanced_accuracy": 0.662,
+    "f1": 0.985,
+    "mcc": 0.561
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCCCCCCCCCCCCCCCCCC.......",
+    "Q4": "ooxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........................................CCCCCCCC..................xxxxx",
+    "Q5": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "oox...........................CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S2-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S4-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S4-direction-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S4-statuses-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S4-certainty-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  },
+  "S4-lift-read": {
+   "stretch": {
+    "tp": 397,
+    "fp": 0,
+    "fn": 94,
+    "tn": 72,
+    "precision": 1.0,
+    "recall": 0.809,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.904,
+    "f1": 0.894,
+    "mcc": 0.592
+   },
+   "edge": {
+    "tp": 3656,
+    "fp": 0,
+    "fn": 635,
+    "tn": 194,
+    "precision": 1.0,
+    "recall": 0.852,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.926,
+    "f1": 0.92,
+    "mcc": 0.447
+   },
+   "timeline": {
+    "Q1": "o.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q2": "o..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q3": "oooooooooooooooooooooooooooooo...........................................mmmmmmmmmmmmmmmmmmmmmmmm.......",
+    "Q4": "oooooooooooooooooooooooooooooo...........................................mmmmmmmm..................ooooo",
+    "Q5": "o..mCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "Q6": "o..mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC..........",
+    "Q7": "ooo...........................mmmmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.........."
+   }
+  }
+ }
+}

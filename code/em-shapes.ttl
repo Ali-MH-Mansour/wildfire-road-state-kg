@@ -1,0 +1,68 @@
+@prefix em:  <http://example.org/em#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Closed-world admission control (SHACL Core + one SPARQL constraint), version 2.
+# Under OWL's open-world semantics domain/range would only infer types; these
+# shapes reject instead. They run on the graph AFTER the rules in em-rules.ttl.
+
+em:ObservationShape a sh:NodeShape ;
+    sh:targetClass em:Observation ;
+    sh:property [ sh:path em:about ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "An observation must be about exactly one known place." ] ;
+    sh:property [ sh:path em:status ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "An observation must carry exactly one status." ] ;
+    sh:property [ sh:path em:certainty ; sh:minCount 1 ; sh:maxCount 1 ; sh:class em:CertaintyLevel ;
+                  sh:message "An observation must carry exactly one certainty level." ] ;
+    sh:property [ sh:path em:intervalEnd ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ;
+                  sh:message "An observation has no time: it cannot be ordered against others." ] ;
+    sh:property [ sh:path em:validUntil ; sh:maxCount 1 ;
+                  sh:message "An observation cannot end twice." ] .
+
+em:RoadObservationShape a sh:NodeShape ;
+    sh:targetClass em:RoadObservation ;
+    sh:property [ sh:path em:about ;
+                  sh:or ( [ sh:class em:RoadSegment ] [ sh:class em:Road ] ) ;
+                  sh:message "A road observation must be about a road segment or a road in the network." ] ;
+    sh:property [ sh:path em:status ; sh:in ( em:Open em:Closed em:PartialClosure em:Uncertain ) ;
+                  sh:message "Road observation with a status that is not a road status." ] .
+
+em:ShelterObservationShape a sh:NodeShape ;
+    sh:targetClass em:ShelterObservation ;
+    sh:property [ sh:path em:about ; sh:class em:Shelter ;
+                  sh:message "A shelter observation must be about a known shelter." ] ;
+    sh:property [ sh:path em:status ; sh:in ( em:ShelterOpen em:ShelterClosed em:ShelterFull em:Uncertain ) ;
+                  sh:message "Shelter observation with a status that is not a shelter status." ] .
+
+em:AreaLiftShape a sh:NodeShape ;
+    sh:targetClass em:AreaLiftReport ;
+    sh:property [ sh:path em:liftsClosuresOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class em:Hazard ;
+                  sh:message "An area lift must name the one hazard whose closures it lifts." ] ;
+    sh:property [ sh:path em:liftArea ; sh:minCount 1 ; sh:maxCount 1 ; sh:class em:Area ;
+                  sh:message "An area lift must name its area." ] ;
+    sh:property [ sh:path em:intervalEnd ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ;
+                  sh:message "An area lift has no time." ] .
+
+# Two observations about the same place whose validity intervals overlap, with
+# different statuses, and neither superseding the other: the KG holds a conflict
+# that the supersession operator did not resolve (e.g. a hedged report newer than
+# a stated one, both are kept).
+em:ConflictShape a sh:NodeShape ;
+    sh:targetClass em:Observation ;
+    sh:sparql [
+        sh:message "Unresolved conflict: overlapping observations of one place with different statuses." ;
+        sh:select """
+            PREFIX em: <http://example.org/em#>
+            SELECT $this ?o WHERE {
+                $this em:about ?p ; em:status ?s1 ; em:intervalEnd ?a1 .
+                ?o em:about ?p ; em:status ?s2 ; em:intervalEnd ?a2 .
+                FILTER (?o != $this && ?s1 != ?s2 && STR($this) < STR(?o))
+                OPTIONAL { $this em:validUntil ?u1 }
+                OPTIONAL { ?o em:validUntil ?u2 }
+                FILTER (?a1 < COALESCE(?u2, 9999999999) && ?a2 < COALESCE(?u1, 9999999999))
+                FILTER NOT EXISTS { $this em:directlySupersedes+ ?o }
+                FILTER NOT EXISTS { ?o em:directlySupersedes+ $this }
+                BIND (EXISTS { $this em:derivedFrom ?l1 } AS ?d1)
+                BIND (EXISTS { ?o em:derivedFrom ?l2 } AS ?d2)
+                FILTER (?d1 = ?d2)       # a lift-derived observation always yields
+            }""" ] .

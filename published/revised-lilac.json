@@ -1,0 +1,215 @@
+{
+ "reports": 135,
+ "located": {
+  "none": 86,
+  "at": 19,
+  "segment": 26,
+  "unresolved": 4
+ },
+ "lifts_area": 6,
+ "lifts_foreign": 0,
+ "lifts_road": 5,
+ "planned": 0,
+ "results": {
+  "revised": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "- reading": {
+   "tp": 225,
+   "fp": 0,
+   "fn": 66,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.773,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.887,
+   "f1": 0.872,
+   "mcc": 0.785,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "- location": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "- lift scope": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "- time precision": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "old rules, new reading": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "v2": {
+   "tp": 197,
+   "fp": 0,
+   "fn": 94,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.677,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.838,
+   "f1": 0.807,
+   "mcc": 0.705,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "latest, new reading": {
+   "tp": 291,
+   "fp": 222,
+   "fn": 0,
+   "tn": 38,
+   "precision": 0.567,
+   "recall": 1.0,
+   "specificity": 0.146,
+   "balanced_accuracy": 0.573,
+   "f1": 0.724,
+   "mcc": 0.288,
+   "timeline": {
+    "L0": ".ooxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "latest + direction, new reading": {
+   "tp": 291,
+   "fp": 222,
+   "fn": 0,
+   "tn": 38,
+   "precision": 0.567,
+   "recall": 1.0,
+   "specificity": 0.146,
+   "balanced_accuracy": 0.573,
+   "f1": 0.724,
+   "mcc": 0.288,
+   "timeline": {
+    "L0": ".ooxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "whole road, new reading": {
+   "tp": 291,
+   "fp": 260,
+   "fn": 0,
+   "tn": 0,
+   "precision": 0.528,
+   "recall": 1.0,
+   "specificity": 0.0,
+   "balanced_accuracy": 0.5,
+   "f1": 0.691,
+   "mcc": null,
+   "timeline": {
+    "L0": ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  }
+ }
+}

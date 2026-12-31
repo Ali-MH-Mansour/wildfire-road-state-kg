@@ -1,0 +1,27 @@
+@prefix em:   <http://example.org/em#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix geo:  <http://www.opengis.net/ont/geosparql#> .
+
+# Light alignment: mapping axioms only, no owl:imports.
+# EMPATHI and other crisis ontologies are cited in the paper, not mapped here,
+# until their terms have been checked.
+
+em:Observation  rdfs:subClassOf sosa:Observation .
+em:about        rdfs:subPropertyOf sosa:hasFeatureOfInterest .
+em:status       skos:closeMatch sosa:hasSimpleResult .
+em:reportedAt   skos:closeMatch sosa:phenomenonTime .
+
+em:Report       rdfs:subClassOf prov:Entity .
+em:Observation  rdfs:subClassOf prov:Entity .
+em:Source       rdfs:subClassOf prov:Agent .
+em:hasSource    rdfs:subPropertyOf prov:wasAttributedTo .
+em:derivedFrom  rdfs:subPropertyOf prov:wasDerivedFrom .
+em:supersedes   skos:closeMatch prov:wasRevisionOf .
+
+em:validUntil   skos:closeMatch time:hasEnd .
+em:Place        rdfs:subClassOf geo:Feature .
+em:withinArea   skos:closeMatch geo:sfWithin .

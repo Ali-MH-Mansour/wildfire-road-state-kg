@@ -1,0 +1,498 @@
+ts,source_type,stream_id,kind,road,status,raw_status,certainty,cause,direction,from,to,at,shelter
+1512608793,Twitter,CrisisFACTS-001-Twitter-24194-0,road,,Closed,Closed,stated,fire,,,,,
+1512612805,Twitter,CrisisFACTS-001-Twitter-4902-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512613031,Twitter,CrisisFACTS-001-Twitter-40291-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512613418,Twitter,CrisisFACTS-001-Twitter-48658-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512613578,Twitter,CrisisFACTS-001-Twitter-4962-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512614820,Twitter,CrisisFACTS-001-Twitter-20160-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512614980,Twitter,CrisisFACTS-001-Twitter-44497-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512615172,Twitter,CrisisFACTS-001-Twitter-27112-0,road,I-15,PartialClosure,Closed,stated,other,NB,,,,
+1512615460,Twitter,CrisisFACTS-001-Twitter-44975-0,road,,Closed,Closed,stated,unknown,,,,,
+1512615494,Twitter,CrisisFACTS-001-Twitter-30456-0,road,,Closed,Closed,stated,unknown,,,,,
+1512615746,Twitter,CrisisFACTS-001-Twitter-3942-0,road,I-15,PartialClosure,Closed,stated,other,NB,,,,
+1512616813,Twitter,CrisisFACTS-001-Twitter-37180-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512657848,Twitter,CrisisFACTS-001-Twitter-9287-0,road,,Closed,Closed,stated,fire,,,,,
+1512661442,Twitter,CrisisFACTS-001-Twitter-9395-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512662351,Twitter,CrisisFACTS-001-Twitter-46329-0,road,I-15,Closed,Closed,stated,other,SB,,Deer Springs Road,,
+1512662790,Twitter,CrisisFACTS-001-Twitter-28343-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512667272,Twitter,CrisisFACTS-001-Twitter-39655-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512668176,Twitter,CrisisFACTS-001-Twitter-25517-0,road,,Closed,Closed,stated,fire,,,,,
+1512668204,Twitter,CrisisFACTS-001-Twitter-36831-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512668236,Twitter,CrisisFACTS-001-Twitter-15594-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512669138,Twitter,CrisisFACTS-001-Twitter-43897-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1512676593,Twitter,CrisisFACTS-001-Twitter-208-0,road,Old Highway 395,Closed,Closed,stated,unknown,SB,,,,
+1512676593,Twitter,CrisisFACTS-001-Twitter-208-0,road,I-15,PartialClosure,Closed,stated,unknown,SB,,,,
+1512678914,Twitter,CrisisFACTS-001-Twitter-17047-0,road,I-15,PartialClosure,Closed,stated,unknown,SB,,,,
+1512678914,Twitter,CrisisFACTS-001-Twitter-17047-0,road,CA 76,Closed,Closed,stated,unknown,SB,Old Highway 395,Gird Road,,
+1512678914,Twitter,CrisisFACTS-001-Twitter-17047-0,road,Old Highway 395,Closed,Closed,stated,unknown,SB,,,,
+1512678930,Twitter,CrisisFACTS-001-Twitter-24588-0,road,CA 76,Closed,Closed,stated,fire,,Old Highway 395,Gird Road,,
+1512678938,Twitter,CrisisFACTS-001-Twitter-46230-0,road,CA 76,Closed,Closed,stated,fire,,Gird Road,Old Highway 395,,
+1512679128,Twitter,CrisisFACTS-001-Twitter-47198-0,road,I-15,Uncertain,Closed,hedged,fire,SOUTHBOUND,,,,
+1512679218,Twitter,CrisisFACTS-001-Twitter-38093-0,road,CA 76,Closed,Closed,stated,fire,SOUTHBOUND,,,,
+1512679259,Twitter,CrisisFACTS-001-Twitter-1787-0,road,I-15,PartialClosure,Closed,stated,fire,SB,,,,
+1512679310,Twitter,CrisisFACTS-001-Twitter-32174-0,road,I-15,PartialClosure,Closed,stated,fire,SB,,,CA 76,
+1512679536,Twitter,CrisisFACTS-001-Twitter-42763-0,road,CA 76,Closed,Closed,stated,fire,SB,,,,
+1512679536,Twitter,CrisisFACTS-001-Twitter-42763-0,road,I-15,PartialClosure,Closed,stated,fire,SB,,,,
+1512679645,Twitter,CrisisFACTS-001-Twitter-22481-0,road,I-15,Closed,Closed,stated,fire,,,,,
+1512679690,Twitter,CrisisFACTS-001-Twitter-10881-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512679796,Twitter,CrisisFACTS-001-Twitter-33487-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512679815,Twitter,CrisisFACTS-001-Twitter-15241-0,road,CA 76,Closed,Closed,stated,fire,,Gird Road,,,
+1512679870,Twitter,CrisisFACTS-001-Twitter-8105-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512680002,Twitter,CrisisFACTS-001-Twitter-33059-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512680201,Twitter,CrisisFACTS-001-Twitter-35927-0,road,I-15,PartialClosure,Closed,stated,fire,,,,CA 76,
+1512680204,Twitter,CrisisFACTS-001-Twitter-36540-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512680623,Twitter,CrisisFACTS-001-Twitter-12470-0,road,Old Highway 395,Closed,Closed,stated,fire,,,,,
+1512680820,Twitter,CrisisFACTS-001-Twitter-13354-0,road,Old Highway 395,Closed,Closed,stated,fire,,West Lilac Road,CA 76,,
+1512682015,Twitter,CrisisFACTS-001-Twitter-29377-0,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1512682177,Twitter,CrisisFACTS-001-Twitter-23602-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512682612,Twitter,CrisisFACTS-001-Twitter-46712-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512682977,Twitter,CrisisFACTS-001-Twitter-36449-0,shelter,,Mentioned,,,,,,,,East Valley Community Center
+1512683198,Twitter,CrisisFACTS-001-Twitter-26141-0,shelter,,Mentioned,,,,,,,,East Valley Community Center
+1512683287,Twitter,CrisisFACTS-001-Twitter-41758-0,shelter,,Open,,,,,,,,Fallbrook  Pechanga Casino
+1512683687,Twitter,CrisisFACTS-001-Twitter-12321-0,shelter,,Mentioned,,,,,,,,Fallbrook High School
+1512683687,Twitter,CrisisFACTS-001-Twitter-12321-0,shelter,,Mentioned,,,,,,,,Pachenga Casino
+1512683687,Twitter,CrisisFACTS-001-Twitter-12321-0,shelter,,Mentioned,,,,,,,,Pala Casino
+1512684156,Twitter,CrisisFACTS-001-Twitter-33373-0,shelter,,Open,,,,,,,,Fallbrook High School Pechanga Casino Pala Casino
+1512684351,Twitter,CrisisFACTS-001-Twitter-9751-0,shelter,,Mentioned,,,,,,,,FHSWarriors Fallbrook High School
+1512684442,Twitter,CrisisFACTS-001-Twitter-20165-0,shelter,,Open,,,,,,,,Fallbrook High School
+1512684442,Twitter,CrisisFACTS-001-Twitter-20165-0,shelter,,Open,,,,,,,,Pechanga Casino
+1512684442,Twitter,CrisisFACTS-001-Twitter-20165-0,shelter,,Open,,,,,,,,Pala Casino
+1512684487,Twitter,CrisisFACTS-001-Twitter-49483-0,road,I-15,Closed,Closed,stated,unknown,,,,,
+1512684491,Twitter,CrisisFACTS-001-Twitter-49045-0,road,CA 76,Closed,Closed,stated,fire,EB,East Vista Way,,,
+1512684491,Twitter,CrisisFACTS-001-Twitter-49045-0,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1512684493,Twitter,CrisisFACTS-001-Twitter-25263-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512684528,Twitter,CrisisFACTS-001-Twitter-28616-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512684598,Twitter,CrisisFACTS-001-Twitter-47639-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512684669,Twitter,CrisisFACTS-001-Twitter-7272-0,shelter,,Mentioned,,,,,,,,LilacFire New Evacuation Center
+1512684715,Twitter,CrisisFACTS-001-Twitter-24051-0,shelter,,Open,,,,,,,,Ir2XP8Sg8x    Fallbrook High School
+1512684746,Twitter,CrisisFACTS-001-Twitter-303-0,shelter,,Open,,,,,,,,Fallbrook High School Pechanga Casino
+1512684781,Twitter,CrisisFACTS-001-Twitter-38411-0,road,CA 76,Closed,Closed,stated,unknown,,,,,
+1512684815,Twitter,CrisisFACTS-001-Twitter-1-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1512684872,Twitter,CrisisFACTS-001-Twitter-5555-0,road,I-15,PartialClosure,Closed,stated,fire,,,,,
+1512684995,Twitter,CrisisFACTS-001-Twitter-29644-0,shelter,,Open,,,,,,,,East Valley Community Center
+1512685821,Twitter,CrisisFACTS-001-Twitter-12025-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512685837,Twitter,CrisisFACTS-001-Twitter-24092-0,road,CA 76,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,,
+1512686298,Twitter,CrisisFACTS-001-Twitter-27008-0,shelter,,Open,,,,,,,,East Valley Community Center
+1512686396,Twitter,CrisisFACTS-001-Twitter-39778-0,shelter,,Mentioned,,,,,,,,LilacFire   Evacuation Center
+1512686527,Twitter,CrisisFACTS-001-Twitter-39160-0,shelter,,Open,,,,,,,,East Valley Community Center
+1512686748,Twitter,CrisisFACTS-001-Twitter-6336-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512687035,Twitter,CrisisFACTS-001-Twitter-1309-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512687325,Twitter,CrisisFACTS-001-Twitter-5396-0,road,Old River Road,Closed,Closed,stated,fire,,,,Vista Way,
+1512687718,Twitter,CrisisFACTS-001-Twitter-263-0,road,CA 76,Uncertain,Closed,hedged,unknown,,,,,
+1512687785,Twitter,CrisisFACTS-001-Twitter-27118-0,shelter,,Closed,,,,,,,,East Valley Community Center
+1512688313,Twitter,CrisisFACTS-001-Twitter-1453-0,shelter,,Open,,,,,,,,Fallbrook High School
+1512688315,Twitter,CrisisFACTS-001-Twitter-4818-0,shelter,,Open,,,,,,,,Fallbrook High School
+1512688520,Twitter,CrisisFACTS-001-Twitter-8684-0,road,CA 76,Closed,Closed,stated,fire,EB,Camino del Rey,Old Highway 395,,
+1512688592,Twitter,CrisisFACTS-001-Twitter-17890-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512688788,Twitter,CrisisFACTS-001-Twitter-42508-0,shelter,,Mentioned,,,,,,,,LilacFire Evacuation Centers  Fallbrook High School Great Oak High School
+1512688788,Twitter,CrisisFACTS-001-Twitter-42508-0,shelter,,Mentioned,,,,,,,,Pala Casino
+1512689658,Twitter,CrisisFACTS-001-Twitter-42558-0,shelter,,Open,,,,,,,,Oak High School
+1512689658,Twitter,CrisisFACTS-001-Twitter-42558-0,shelter,,Open,,,,,,,,Mesa High School
+1512689659,Twitter,CrisisFACTS-001-Twitter-44824-0,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,East Vista Way,Old Highway 395,,
+1512689659,Twitter,CrisisFACTS-001-Twitter-49251-0,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,East Vista Way,Old Highway 395,,
+1512689719,Twitter,CrisisFACTS-001-Twitter-47521-0,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,East Vista Way,Old Highway 395,,
+1512689763,Twitter,CrisisFACTS-001-Twitter-4484-0,shelter,,Open,,,,,,,,Oak High School
+1512689763,Twitter,CrisisFACTS-001-Twitter-4484-0,shelter,,Open,,,,,,,,Mesa High School
+1512689811,Twitter,CrisisFACTS-001-Twitter-42364-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512690084,Twitter,CrisisFACTS-001-Twitter-20811-0,shelter,,Open,,,,,,,,Evacuation Center
+1512690084,Twitter,CrisisFACTS-001-Twitter-22788-0,shelter,,Open,,,,,,,,Evacuation Center
+1512690450,Twitter,CrisisFACTS-001-Twitter-34343-0,road,CA 76,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,,
+1512690887,Twitter,CrisisFACTS-001-Twitter-517-0,shelter,,Mentioned,,,,,,,,Great Oak High School
+1512690906,Twitter,CrisisFACTS-001-Twitter-38534-0,shelter,,Mentioned,,,,,,,,Great Oak High School
+1512690960,Twitter,CrisisFACTS-001-Twitter-35770-0,shelter,,Mentioned,,,,,,,,Great Oak High School
+1512691195,Twitter,CrisisFACTS-001-Twitter-45905-0,road,CA 76,Uncertain,Closed,hedged,fire,BOTH DIRECTIONS,,,,
+1512691200,News,CrisisFACTS-001-News-12-13,road,I-15,Closed,Closed,stated,unknown,,,,,
+1512691200,News,CrisisFACTS-001-News-18-6,road,,Closed,Closed,stated,unknown,,,,,
+1512691200,News,CrisisFACTS-001-News-18-5,road,,Closed,Closed,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-9-20,road,,Closed,Closed,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-10-11,shelter,,Open,,,,,,,,Bostonia Recreation Center
+1512691200,News,CrisisFACTS-001-News-10-15,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512691200,News,CrisisFACTS-001-News-10-13,shelter,,Full,,,,,,,,The Oceanside High School
+1512691200,News,CrisisFACTS-001-News-10-13,shelter,,Full,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-7-14,shelter,,Mentioned,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-7-14,shelter,,Mentioned,,,,,,,,Bostonia Recreation Center
+1512691200,News,CrisisFACTS-001-News-7-14,shelter,,Mentioned,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-5-10,road,ALL,AreaLift,,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-10-12,shelter,,Full,,,,,,,,Stagecoach Community Park
+1512691200,News,CrisisFACTS-001-News-10-12,shelter,,Full,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-5-13,shelter,,Open,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-26-10,road,North River Road,Closed,Closed,stated,unknown,EASTBOUND,,,,
+1512691200,News,CrisisFACTS-001-News-26-46,shelter,,Closed,,,,,,,,Great Oak High School
+1512691200,News,CrisisFACTS-001-News-26-46,shelter,,Closed,,,,,,,,Fallbrook High School
+1512691200,News,CrisisFACTS-001-News-26-34,road,Gopher Canyon Road,Closed,Closed,stated,unknown,,East Vista Way,Little Gopher Canyon Road,,
+1512691200,News,CrisisFACTS-001-News-26-33,road,I-15,Open,Open,stated,fire,SOUTHBOUND,,,,
+1512691200,News,CrisisFACTS-001-News-26-45,shelter,,Open,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-26-27,shelter,,Mentioned,,,,,,,,Fallbrook High School
+1512691200,News,CrisisFACTS-001-News-28-18,road,,Closed,Closed,stated,unknown,,,,,
+1512691200,News,CrisisFACTS-001-News-30-5,shelter,,Open,,,,,,,,Fallbrook High School
+1512691200,News,CrisisFACTS-001-News-30-5,shelter,,Open,,,,,,,,Pala Casino
+1512691200,News,CrisisFACTS-001-News-30-5,shelter,,Open,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-32-21,road,,Open,Open,stated,unknown,,,,,
+1512691200,News,CrisisFACTS-001-News-32-12,shelter,,Mentioned,,,,,,,,The Del Mar Fairgrounds Animal Evacuation Center
+1512691200,News,CrisisFACTS-001-News-32-5,shelter,,Mentioned,,,,,,,,Recreation Center
+1512691200,News,CrisisFACTS-001-News-32-5,shelter,,Mentioned,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-32-0,road,ALL,AreaLift,,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-37-1,shelter,,Closed,,,,,,,,SHELTER LOCATIONS  East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-37-1,shelter,,Closed,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-37-1,shelter,,Closed,,,,,,,,Stagecoach Community Park
+1512691200,News,CrisisFACTS-001-News-37-9,shelter,,Mentioned,,,,,,,,Murrieta Mesa High School
+1512691200,News,CrisisFACTS-001-News-38-24,road,CA 76,Closed,Closed,stated,unknown,,,,,
+1512691200,News,CrisisFACTS-001-News-38-12,shelter,,Open,,,,,,,,Palomar College
+1512691200,News,CrisisFACTS-001-News-38-11,shelter,,Full,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-39-9,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-39-8,shelter,,Open,,,,,,,,East Valley Community Center
+1512691200,News,CrisisFACTS-001-News-39-8,shelter,,Open,,,,,,,,Recreation Center
+1512691200,News,CrisisFACTS-001-News-44-1,road,,Mixed,Mixed,stated,fire,,,,,
+1512691200,News,CrisisFACTS-001-News-44-11,shelter,,Mentioned,,,,,,,,Fallbrook High School  Pechanga Casino  Pala Casino
+1512691200,News,CrisisFACTS-001-News-44-11,shelter,,Mentioned,,,,,,,,Sullivan Middle School
+1512691200,News,CrisisFACTS-001-News-44-14,road,Old Highway 395,Closed,Closed,stated,unknown,,West Lilac Road,CA 76,,
+1512691200,News,CrisisFACTS-001-News-44-8,shelter,,Open,,,,,,,,Great Oak High School
+1512691263,Twitter,CrisisFACTS-001-Twitter-29647-0,road,I-15,Closed,Closed,stated,fire,SB,,,,
+1512691672,Twitter,CrisisFACTS-001-Twitter-14123-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512691888,Twitter,CrisisFACTS-001-Twitter-41243-0,shelter,,Mentioned,,,,,,,,Great Oak High School
+1512692332,Twitter,CrisisFACTS-001-Twitter-15247-0,road,,Closed,Closed,stated,fire,,,,,
+1512692393,Twitter,CrisisFACTS-001-Twitter-38765-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512692878,Twitter,CrisisFACTS-001-Twitter-41817-0,road,,Closed,Closed,stated,fire,,,,,
+1512693053,Twitter,CrisisFACTS-001-Twitter-40804-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512693230,Twitter,CrisisFACTS-001-Twitter-12473-0,shelter,,Mentioned,,,,,,,,Emergency Evacuation Center
+1512694719,Twitter,CrisisFACTS-001-Twitter-33651-0,shelter,,NotAShelter,,,,,,,,Pala Casino
+1512694778,Twitter,CrisisFACTS-001-Twitter-3659-0,road,CA 76,Closed,Closed,stated,unknown,EB,,,North Santa Fe Avenue,
+1512694935,Twitter,CrisisFACTS-001-Twitter-26095-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695160,Twitter,CrisisFACTS-001-Twitter-28089-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695160,Twitter,CrisisFACTS-001-Twitter-28089-0,shelter,,Open,,,,,,,,Great Oak High School
+1512695202,Twitter,CrisisFACTS-001-Twitter-15102-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695202,Twitter,CrisisFACTS-001-Twitter-10361-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695220,Twitter,CrisisFACTS-001-Twitter-9451-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695242,Twitter,CrisisFACTS-001-Twitter-38419-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695242,Twitter,CrisisFACTS-001-Twitter-32707-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695243,Twitter,CrisisFACTS-001-Twitter-15726-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695303,Twitter,CrisisFACTS-001-Twitter-23441-0,shelter,,Open,,,,,,,,Evacuation Center
+1512695303,Twitter,CrisisFACTS-001-Twitter-23441-0,shelter,,Open,,,,,,,,Stagecoach Community Park. Great Oak High School
+1512695523,Twitter,CrisisFACTS-001-Twitter-9146-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512695985,Twitter,CrisisFACTS-001-Twitter-4648-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512696150,Twitter,CrisisFACTS-001-Twitter-2407-0,shelter,,Open,,,,,,,,Del Mar Fairgrounds
+1512696373,Twitter,CrisisFACTS-001-Twitter-6912-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512696731,Twitter,CrisisFACTS-001-Twitter-9248-0,shelter,,Open,,,,,,,,Stagecoach Community Park
+1512696807,Twitter,CrisisFACTS-001-Twitter-43966-0,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512696808,Twitter,CrisisFACTS-001-Twitter-34863-0,shelter,,Mentioned,,,,,,,,Great Oaks High School
+1512696896,Twitter,CrisisFACTS-001-Twitter-49672-0,road,,Closed,Closed,stated,fire,,,,,
+1512696974,Twitter,CrisisFACTS-001-Twitter-1043-0,shelter,,Mentioned,,,,,,,,Great Oaks High School
+1512697229,Twitter,CrisisFACTS-001-Twitter-27181-0,shelter,,Mentioned,,,,,,,,Great Oaks High School
+1512697604,Twitter,CrisisFACTS-001-Twitter-38484-0,road,,Closed,Closed,stated,unknown,,,,,
+1512697857,Twitter,CrisisFACTS-001-Twitter-24142-0,shelter,,Mentioned,,,,,,,,East Valley Community Center
+1512698017,Twitter,CrisisFACTS-001-Twitter-42726-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512698504,Twitter,CrisisFACTS-001-Twitter-8844-0,road,North River Road,Closed,Closed,stated,fire,,,,,
+1512698757,Twitter,CrisisFACTS-001-Twitter-26008-0,road,,Closed,Closed,stated,fire,,,,,
+1512699368,Twitter,CrisisFACTS-001-Twitter-8998-0,shelter,,Mentioned,,,,,,,,Great Oaks High School
+1512699633,Twitter,CrisisFACTS-001-Twitter-30465-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512700012,Twitter,CrisisFACTS-001-Twitter-28511-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512700213,Twitter,CrisisFACTS-001-Twitter-8495-0,road,,Closed,Closed,stated,fire,,,,,
+1512701166,Twitter,CrisisFACTS-001-Twitter-9196-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512701166,Twitter,CrisisFACTS-001-Twitter-9196-0,shelter,,Mentioned,,,,,,,,New Venture Christian Fellowship
+1512701260,Twitter,CrisisFACTS-001-Twitter-26652-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512701260,Twitter,CrisisFACTS-001-Twitter-26652-0,shelter,,Mentioned,,,,,,,,New Venture Christian Fellowship
+1512701502,Twitter,CrisisFACTS-001-Twitter-11685-0,road,,Closed,Closed,stated,fire,,,,,
+1512701519,Twitter,CrisisFACTS-001-Twitter-23192-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512701899,Twitter,CrisisFACTS-001-Twitter-16278-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512701899,Twitter,CrisisFACTS-001-Twitter-16278-0,shelter,,Mentioned,,,,,,,,New Venture Christian Fellowship
+1512702063,Twitter,CrisisFACTS-001-Twitter-32672-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512703085,Twitter,CrisisFACTS-001-Twitter-1457-0,road,,Closed,Closed,stated,fire,,,,,
+1512703117,Twitter,CrisisFACTS-001-Twitter-27345-0,road,,Closed,Closed,stated,fire,,,,,
+1512703347,Twitter,CrisisFACTS-001-Twitter-47813-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512704005,Twitter,CrisisFACTS-001-Twitter-8691-0,shelter,,Closed,,,,,,,,The Great Oak High School
+1512704406,Twitter,CrisisFACTS-001-Twitter-21756-0,road,,Closed,Closed,stated,fire,,,,,
+1512704575,Twitter,CrisisFACTS-001-Twitter-3704-0,road,,Closed,Closed,stated,fire,,,,,
+1512707382,Twitter,CrisisFACTS-001-Twitter-8019-0,road,,Closed,Closed,stated,fire,,,,,
+1512707478,Twitter,CrisisFACTS-001-Twitter-37245-0,road,,Closed,Closed,stated,fire,,,,,
+1512707711,Twitter,CrisisFACTS-001-Twitter-19110-0,road,,Closed,Closed,stated,fire,,,,,
+1512708608,Twitter,CrisisFACTS-001-Twitter-32480-0,shelter,,Mentioned,,,,,,,,Evacuation Center
+1512708869,Twitter,CrisisFACTS-001-Twitter-31917-0,shelter,,Open,,,,,,,,Stagecoach Community Center
+1512709183,Twitter,CrisisFACTS-001-Twitter-10691-0,shelter,,Open,,,,,,,,Oceanside High School
+1512709184,Twitter,CrisisFACTS-001-Twitter-22867-0,shelter,,Open,,,,,,,,Oceanside High School
+1512709185,Twitter,CrisisFACTS-001-Twitter-34115-0,shelter,,Open,,,,,,,,Oceanside High School
+1512710541,Twitter,CrisisFACTS-001-Twitter-29255-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512711301,Twitter,CrisisFACTS-001-Twitter-30425-0,road,,Closed,Closed,stated,unknown,,,,,
+1512711813,Twitter,CrisisFACTS-001-Twitter-934-0,shelter,,Closed,,,,,,,,Fallbrook High School
+1512711990,Twitter,CrisisFACTS-001-Twitter-8502-0,shelter,,Closed,,,,,,,,Fallbrook High School
+1512713527,Twitter,CrisisFACTS-001-Twitter-34457-0,shelter,,Closed,,,,,,,,Fallbrook High School
+1512715129,Twitter,CrisisFACTS-001-Twitter-47978-0,road,,Closed,Closed,stated,fire,,,,,
+1512715840,Twitter,CrisisFACTS-001-Twitter-4220-0,shelter,,Full,,,,,,,,Stagecoach Community Center
+1512717352,Twitter,CrisisFACTS-001-Twitter-38774-0,shelter,,Full,,,,,,,,Stagecoach Community Center
+1512717352,Twitter,CrisisFACTS-001-Twitter-38774-0,shelter,,Full,,,,,,,,Oceanside High School
+1512717398,Twitter,CrisisFACTS-001-Twitter-38054-0,shelter,,Full,,,,,,,,Stagecoach Community Center
+1512717398,Twitter,CrisisFACTS-001-Twitter-38054-0,shelter,,Full,,,,,,,,Oceanside High School
+1512717466,Twitter,CrisisFACTS-001-Twitter-32188-0,shelter,,Full,,,,,,,,Oside High School
+1512717466,Twitter,CrisisFACTS-001-Twitter-32188-0,shelter,,Full,,,,,,,,East Valley Community Center
+1512717468,Twitter,CrisisFACTS-001-Twitter-31868-0,shelter,,Full,,,,,,,,KPBSnews Oside High School
+1512717875,Twitter,CrisisFACTS-001-Twitter-7631-0,road,,Closed,Closed,stated,fire,,,,,
+1512717957,Twitter,CrisisFACTS-001-Twitter-4066-0,shelter,,Full,,,,,,,,Oceanside High School
+1512719157,Twitter,CrisisFACTS-001-Twitter-18436-0,shelter,,Full,,,,,,,,Stagecoach Community Park
+1512719157,Twitter,CrisisFACTS-001-Twitter-5792-0,shelter,,Full,,,,,,,,Stagecoach Community Park
+1512719420,Twitter,CrisisFACTS-001-Twitter-18437-0,shelter,,Mentioned,,,,,,,,Stagecoach Community Park
+1512719544,Twitter,CrisisFACTS-001-Twitter-27413-0,shelter,,Full,,,,,,,,Stagecoach Community Center
+1512719545,Twitter,CrisisFACTS-001-Twitter-25636-0,shelter,,Full,,,,,,,,Oside High School
+1512719563,Twitter,CrisisFACTS-001-Twitter-1513-0,shelter,,Full,,,,,,,,Oceanside High School
+1512719612,Twitter,CrisisFACTS-001-Twitter-36223-0,shelter,,Mentioned,,,,,,,,LilacFire   Fallbrook High School
+1512719612,Twitter,CrisisFACTS-001-Twitter-36223-0,shelter,,Mentioned,,,,,,,,Pala Casino
+1512720488,Twitter,CrisisFACTS-001-Twitter-14276-0,shelter,,Full,,,,,,,,Stagecoach Community Park
+1512721808,Reddit,CrisisFACTS-001-Reddit-s10-1,shelter,,Mentioned,,,,,,,,All West of Lilac Rd. Sullivan Middle School
+1512721808,Reddit,CrisisFACTS-001-Reddit-s10-1,shelter,,Mentioned,,,,,,,,Bonsall Elementary
+1512721808,Reddit,CrisisFACTS-001-Reddit-s10-1,shelter,,Mentioned,,,,,,,,Evacuation Center
+1512722450,Twitter,CrisisFACTS-001-Twitter-35631-0,road,CA 76,Closed,Closed,stated,unknown,,,,,
+1512723733,Twitter,CrisisFACTS-001-Twitter-39792-0,road,,Closed,Closed,stated,fire,,,,,
+1512724797,Twitter,CrisisFACTS-001-Twitter-12428-0,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512725741,Twitter,CrisisFACTS-001-Twitter-41527-0,road,CA 76,Closed,Closed,stated,fire,,,,El Camino Real,
+1512727330,Twitter,CrisisFACTS-001-Twitter-4548-0,shelter,,Open,,,,,,,,Palomar College
+1512727330,Twitter,CrisisFACTS-001-Twitter-6141-0,shelter,,Open,,,,,,,,Palomar College
+1512727418,Twitter,CrisisFACTS-001-Twitter-28627-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512727643,Twitter,CrisisFACTS-001-Twitter-1611-0,shelter,,Open,,,,,,,,Palomar College
+1512727660,Twitter,CrisisFACTS-001-Twitter-20942-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512727687,Twitter,CrisisFACTS-001-Twitter-37303-0,shelter,,Open,,,,,,,,Palomar College
+1512730583,Twitter,CrisisFACTS-001-Twitter-30215-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512730630,Twitter,CrisisFACTS-001-Twitter-21858-0,shelter,,Open,,,,,,,,LilacFire  Oceanside High School
+1512731243,Twitter,CrisisFACTS-001-Twitter-22233-0,shelter,,Open,,,,,,,,Palomar College
+1512733826,Twitter,CrisisFACTS-001-Twitter-19319-0,shelter,,Open,,,,,,,,Palomar College
+1512734090,Twitter,CrisisFACTS-001-Twitter-14922-0,road,I-5,Closed,Closed,stated,unknown,SB,,,,
+1512734555,Twitter,CrisisFACTS-001-Twitter-43155-0,road,I-5,Closed,Closed,stated,unknown,SB,,,,
+1512735036,Twitter,CrisisFACTS-001-Twitter-49736-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512735305,Twitter,CrisisFACTS-001-Twitter-22601-0,shelter,,Full,,,,,,,,Stagecoach Community Center
+1512735305,Twitter,CrisisFACTS-001-Twitter-22601-0,shelter,,Full,,,,,,,,Oceanside High School
+1512735354,Twitter,CrisisFACTS-001-Twitter-20886-0,shelter,,Full,,,,,,,,Oceanside High School
+1512735354,Twitter,CrisisFACTS-001-Twitter-21189-0,shelter,,Full,,,,,,,,Oceanside High School
+1512735368,Twitter,CrisisFACTS-001-Twitter-22650-0,shelter,,Full,,,,,,,,Oceanside High School
+1512735368,Twitter,CrisisFACTS-001-Twitter-22650-0,shelter,,Full,,,,,,,,Palomar College
+1512735463,Twitter,CrisisFACTS-001-Twitter-19160-0,shelter,,Open,,,,,,,,Palomar College
+1512736745,Twitter,CrisisFACTS-001-Twitter-38164-0,shelter,,Open,,,,,,,,Palomar College
+1512736833,Twitter,CrisisFACTS-001-Twitter-24500-0,road,,Closed,Closed,stated,fire,,,,,
+1512737121,Twitter,CrisisFACTS-001-Twitter-33340-0,shelter,,Full,,,,,,,,Oceanside High School
+1512737121,Twitter,CrisisFACTS-001-Twitter-33340-0,shelter,,Full,,,,,,,,Palomar College
+1512737182,Twitter,CrisisFACTS-001-Twitter-41255-0,shelter,,Open,,,,,,,,Palomar College
+1512737457,Twitter,CrisisFACTS-001-Twitter-6344-0,shelter,,Full,,,,,,,,Oceanside High School
+1512738469,Twitter,CrisisFACTS-001-Twitter-21015-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512739140,Twitter,CrisisFACTS-001-Twitter-22757-0,shelter,,Full,,,,,,,,Palomar College
+1512740271,Twitter,CrisisFACTS-001-Twitter-36665-0,shelter,,Mentioned,,,,,,,,RedCross Evacuation Center
+1512740335,Twitter,CrisisFACTS-001-Twitter-19320-0,road,CA 76,Closed,Closed,stated,fire,EB,East Vista Way,I-15,,
+1512740335,Twitter,CrisisFACTS-001-Twitter-19320-0,road,CA 76,Closed,Closed,stated,fire,WB,,,,
+1512740465,Twitter,CrisisFACTS-001-Twitter-40862-0,shelter,,Full,,,,,,,,Oceanside High School
+1512741140,Twitter,CrisisFACTS-001-Twitter-33658-0,shelter,,Open,,,,,,,,Palomar College
+1512741172,Twitter,CrisisFACTS-001-Twitter-11052-0,road,CA 76,Closed,Closed,stated,fire,EB,,,,
+1512741225,Twitter,CrisisFACTS-001-Twitter-27652-0,road,,Closed,Closed,stated,fire,,,,,
+1512741362,Twitter,CrisisFACTS-001-Twitter-34221-0,shelter,,Closed,,,,,,,,Palomar College
+1512741983,Twitter,CrisisFACTS-001-Twitter-39019-0,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512743434,Twitter,CrisisFACTS-001-Twitter-2468-0,road,CA 76,Closed,Closed,stated,fire,EB,Vista Way,I-15,,
+1512744546,Twitter,CrisisFACTS-001-Twitter-4727-0,road,,Closed,Closed,stated,fire,,,,,
+1512744955,Twitter,CrisisFACTS-001-Twitter-22835-0,road,CA 76,Closed,Closed,stated,fire,,I-15,College Boulevard,,
+1512747484,Twitter,CrisisFACTS-001-Twitter-31873-0,road,CA 76,Closed,Closed,stated,unknown,,,North Santa Fe Avenue,,
+1512748807,Twitter,CrisisFACTS-001-Twitter-40723-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512748836,Twitter,CrisisFACTS-001-Twitter-1716-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512750703,Reddit,CrisisFACTS-001-Reddit-s53-c222-1,road,I-5,Closed,Closed,stated,fire,,,,,
+1512750703,Reddit,CrisisFACTS-001-Reddit-s53-c83-0,road,,Closed,Closed,stated,fire,,,,,
+1512750703,Reddit,CrisisFACTS-001-Reddit-s53-c48-2,road,,Closed,Closed,stated,fire,,,,,
+1512750703,Reddit,CrisisFACTS-001-Reddit-s53-c222-2,road,,Closed,Closed,stated,fire,,,,,
+1512751818,Twitter,CrisisFACTS-001-Twitter-37063-0,shelter,,Open,,,,,,,,Del Mar Fairgrounds
+1512752819,Twitter,CrisisFACTS-001-Twitter-15358-0,road,CA 76,Closed,Closed,stated,fire,EB,,,,
+1512752941,Twitter,CrisisFACTS-001-Twitter-9349-0,road,,Closed,Closed,stated,unknown,,,,,
+1512753530,Twitter,CrisisFACTS-001-Twitter-49215-0,road,CA 76,Closed,Closed,stated,fire,,West Lilac Road,,,
+1512753568,Twitter,CrisisFACTS-001-Twitter-29853-0,road,,Closed,Closed,stated,fire,,,,,
+1512754064,Twitter,CrisisFACTS-001-Twitter-20176-0,road,CA 76,Closed,Closed,stated,fire,EB,North Santa Fe Avenue,I-15,,
+1512754252,Twitter,CrisisFACTS-001-Twitter-15789-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512754893,Twitter,CrisisFACTS-001-Twitter-13789-0,road,,Closed,Closed,stated,unknown,,,,,
+1512755583,Twitter,CrisisFACTS-001-Twitter-46247-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512755707,Twitter,CrisisFACTS-001-Twitter-6873-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512755860,Twitter,CrisisFACTS-001-Twitter-16688-0,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds Evacuation Center
+1512755860,Twitter,CrisisFACTS-001-Twitter-16188-0,shelter,,Open,,,,,,,,Palomar College
+1512755914,Twitter,CrisisFACTS-001-Twitter-30622-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512756436,Twitter,CrisisFACTS-001-Twitter-12139-0,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512756774,Twitter,CrisisFACTS-001-Twitter-3802-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512758700,Twitter,CrisisFACTS-001-Twitter-320-0,road,Old Highway 395,Closed,Closed,stated,fire,,,,,
+1512758989,Twitter,CrisisFACTS-001-Twitter-41110-0,road,,Closed,Closed,stated,fire,,,,,
+1512759391,Twitter,CrisisFACTS-001-Twitter-22115-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512760657,Twitter,CrisisFACTS-001-Twitter-47660-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512761251,Twitter,CrisisFACTS-001-Twitter-46127-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512763305,Twitter,CrisisFACTS-001-Twitter-43920-0,shelter,,Open,,,,,,,,Palomar College
+1512765137,Twitter,CrisisFACTS-001-Twitter-39421-0,shelter,,Mentioned,,,,,,,,From Fire Evacuation Center
+1512766603,Twitter,CrisisFACTS-001-Twitter-19214-0,shelter,,Mentioned,,,,,,,,Stagecoach Community Park
+1512768544,Twitter,CrisisFACTS-001-Twitter-6570-0,road,,Closed,Closed,stated,fire,,,,,
+1512769335,Twitter,CrisisFACTS-001-Twitter-30478-0,road,,Closed,Closed,stated,fire,,,,,
+1512769999,Twitter,CrisisFACTS-001-Twitter-22918-0,road,,Closed,Closed,stated,unknown,,,,,
+1512773375,Twitter,CrisisFACTS-001-Twitter-31670-0,shelter,,Mentioned,,,,,,,,Fallbrook High School
+1512774663,Twitter,CrisisFACTS-001-Twitter-22960-0,road,,Closed,Closed,stated,unknown,,,,,
+1512775173,Twitter,CrisisFACTS-001-Twitter-4175-0,shelter,,Open,,,,,,,,Palomar College
+1512776110,Twitter,CrisisFACTS-001-Twitter-34572-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512777466,Twitter,CrisisFACTS-001-Twitter-49311-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512777600,News,CrisisFACTS-001-News-45-17,road,,Closed,Closed,stated,fire,,,,,
+1512777600,News,CrisisFACTS-001-News-63-5,shelter,,Mentioned,,,,,,,,Palomar College
+1512777600,News,CrisisFACTS-001-News-67-12,road,CA 76,Closed,Closed,stated,unknown,BOTH DIRECTIONS,,,I-15,
+1512777600,News,CrisisFACTS-001-News-71-22,road,,Closed,Closed,stated,fire,,,,,
+1512777600,News,CrisisFACTS-001-News-64-53,shelter,,Open,,,,,,,,Palomar College
+1512777600,News,CrisisFACTS-001-News-66-9,shelter,,Mentioned,,,,,,,,Fallbrook High School
+1512777600,News,CrisisFACTS-001-News-47-73,shelter,,Mentioned,,,,,,,,Nordhoff High School
+1512777600,News,CrisisFACTS-001-News-67-37,shelter,,Closed,,,,,,,,Oceanside High School
+1512777600,News,CrisisFACTS-001-News-58-21,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512777600,News,CrisisFACTS-001-News-67-36,shelter,,Full,,,,,,,,Palomar College
+1512777600,News,CrisisFACTS-001-News-60-28,road,,Closed,Closed,stated,unknown,,,,,
+1512777600,News,CrisisFACTS-001-News-56-8,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1512777600,News,CrisisFACTS-001-News-71-19,shelter,,Open,,,,,,,,Bostonia Recreation Center
+1512777600,News,CrisisFACTS-001-News-71-19,shelter,,Open,,,,,,,,East Valley Community Center
+1512777600,News,CrisisFACTS-001-News-67-47,road,,Closed,Closed,stated,unknown,,,,,
+1512777600,News,CrisisFACTS-001-News-74-2,road,CA 76,Closed,Closed,stated,unknown,EASTBOUND,East Vista Way,I-15,,
+1512777600,News,CrisisFACTS-001-News-75-27,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1512777600,News,CrisisFACTS-001-News-75-17,road,CA 76,Closed,Closed,stated,fire,BOTH DIRECTIONS,,,,
+1512777600,News,CrisisFACTS-001-News-75-45,road,,Closed,Closed,stated,fire,,,,,
+1512777600,News,CrisisFACTS-001-News-81-27,road,,Closed,Closed,stated,fire,,,,,
+1512777600,News,CrisisFACTS-001-News-81-4,road,,Closed,Closed,stated,unknown,,,,,
+1512777600,News,CrisisFACTS-001-News-81-26,shelter,,Mentioned,,,,,,,,Del Mar Fairgrounds
+1512781239,Twitter,CrisisFACTS-001-Twitter-8026-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512782491,Twitter,CrisisFACTS-001-Twitter-7165-0,road,,Closed,Closed,stated,fire,,,,,
+1512783633,Twitter,CrisisFACTS-001-Twitter-16750-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512786973,Twitter,CrisisFACTS-001-Twitter-12198-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512787826,Twitter,CrisisFACTS-001-Twitter-45096-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512787936,Twitter,CrisisFACTS-001-Twitter-27426-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512789275,Twitter,CrisisFACTS-001-Twitter-5183-0,road,CA 76,Closed,Closed,stated,fire,WB,,,I-15,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5183-0,road,CA 76,Closed,Closed,stated,fire,EB,,,East Vista Way,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5229-0,road,CA 76,Closed,Closed,stated,fire,WB,,,I-15,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5229-0,road,CA 76,Closed,Closed,stated,fire,EB,,,East Vista Way,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5415-0,road,CA 76,Closed,Closed,stated,fire,WB,,,I-15,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5415-0,road,CA 76,Closed,Closed,stated,fire,EB,,,East Vista Way,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5416-0,road,CA 76,Closed,Closed,stated,fire,WB,,,I-15,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5416-0,road,CA 76,Closed,Closed,stated,fire,EB,,,East Vista Way,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5230-0,road,CA 76,Closed,Closed,stated,fire,WB,,,I-15,
+1512789275,Twitter,CrisisFACTS-001-Twitter-5230-0,road,CA 76,Closed,Closed,stated,fire,EB,,,East Vista Way,
+1512810521,Twitter,CrisisFACTS-001-Twitter-39271-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512839942,Twitter,CrisisFACTS-001-Twitter-10187-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512846654,Twitter,CrisisFACTS-001-Twitter-35512-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512847524,Twitter,CrisisFACTS-001-Twitter-41940-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512848861,Twitter,CrisisFACTS-001-Twitter-31346-0,shelter,,Open,,,,,,,,Del Mar Fairgrounds
+1512849449,Twitter,CrisisFACTS-001-Twitter-22843-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512849569,Twitter,CrisisFACTS-001-Twitter-19633-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512850024,Twitter,CrisisFACTS-001-Twitter-17965-0,shelter,,Open,,,,,,,,Del Mar Fairgrounds
+1512852617,Twitter,CrisisFACTS-001-Twitter-35906-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512852887,Twitter,CrisisFACTS-001-Twitter-42701-0,shelter,,Mentioned,,,,,,,,Oceanside High School
+1512857105,Twitter,CrisisFACTS-001-Twitter-21425-0,shelter,,Mentioned,,,,,,,,Palomar College
+1512864000,News,CrisisFACTS-001-News-86-4,road,CA 76,Closed,Closed,stated,unknown,BOTH DIRECTIONS,I-15,East Vista Way,,
+1512864000,News,CrisisFACTS-001-News-86-16,shelter,,Mentioned,,,,,,,,Palomar College
+1512864000,News,CrisisFACTS-001-News-86-16,shelter,,Mentioned,,,,,,,,Recreation Center
+1512864000,News,CrisisFACTS-001-News-89-8,shelter,,Open,,,,,,,,Palomar College
+1512872226,Twitter,CrisisFACTS-001-Twitter-20680-0,road,,Closed,Closed,stated,fire,,,,,
+1512874700,Twitter,CrisisFACTS-001-Twitter-25598-0,road,,Closed,Closed,stated,fire,,,,,
+1512875122,Twitter,CrisisFACTS-001-Twitter-37364-0,road,,Closed,Closed,stated,fire,,,,,
+1512889504,Twitter,CrisisFACTS-001-Twitter-2083-0,road,CA 76,Closed,Closed,stated,fire,,,,,
+1512895615,Reddit,CrisisFACTS-001-Reddit-s30-2,road,,Closed,Closed,stated,unknown,,,,,
+1512924236,Twitter,CrisisFACTS-001-Twitter-20100-0,road,,Closed,Closed,stated,fire,,,,,
+1512924236,Twitter,CrisisFACTS-001-Twitter-42704-0,road,,Closed,Closed,stated,fire,,,,,
+1512925299,Twitter,CrisisFACTS-001-Twitter-29573-0,road,,Closed,Closed,stated,fire,,,,,
+1512926968,Twitter,CrisisFACTS-001-Twitter-45010-0,road,,Closed,Closed,stated,fire,,,,,
+1512927165,Twitter,CrisisFACTS-001-Twitter-38181-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512928288,Twitter,CrisisFACTS-001-Twitter-12701-0,road,,PartialClosure,Closed,stated,other,,,,,
+1512928342,Twitter,CrisisFACTS-001-Twitter-41988-0,road,,Closed,Closed,stated,fire,,,,,
+1512929112,Twitter,CrisisFACTS-001-Twitter-37317-0,road,,Closed,Closed,stated,fire,,,,,
+1512929459,Twitter,CrisisFACTS-001-Twitter-14051-0,road,,Closed,Closed,stated,fire,,,,,
+1512950400,News,CrisisFACTS-001-News-91-10,shelter,,Closed,,,,,,,,Recreation Center
+1512950400,News,CrisisFACTS-001-News-91-10,shelter,,Closed,,,,,,,,Palomar College
+1512950400,News,CrisisFACTS-001-News-98-37,shelter,,Mentioned,,,,,,,,The Del Mar Fairgrounds
+1512950400,News,CrisisFACTS-001-News-98-4,road,ALL,AreaLift,,stated,fire,,,,,
+1512950400,News,CrisisFACTS-001-News-98-35,shelter,,Open,,,,,,,,Palomar College
+1512953045,Twitter,CrisisFACTS-001-Twitter-3865-0,road,CA 76,Open,Open,stated,fire,,East Vista Way,I-15,,
+1512955384,Twitter,CrisisFACTS-001-Twitter-45747-0,road,ALL,AreaLift,,stated,fire,,,,,
+1512956490,Twitter,CrisisFACTS-001-Twitter-18520-0,road,CA 76,Open,Open,stated,fire,,,,,
+1512957076,Twitter,CrisisFACTS-001-Twitter-16000-0,road,ALL,AreaLift,,stated,fire,,,,,
+1512958083,Twitter,CrisisFACTS-001-Twitter-33469-0,road,West Lilac Road,Closed,Closed,stated,fire,,,,,
+1512960421,Twitter,CrisisFACTS-001-Twitter-32891-0,road,CA 76,Open,Open,stated,fire,,,,,
+1512973952,Twitter,CrisisFACTS-001-Twitter-338-0,road,CA 76,Open,Open,stated,fire,,I-15,,,
+1513001983,Twitter,CrisisFACTS-001-Twitter-19426-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513002728,Twitter,CrisisFACTS-001-Twitter-3392-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513002797,Twitter,CrisisFACTS-001-Twitter-14521-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513006207,Twitter,CrisisFACTS-001-Twitter-30007-0,road,I-15,PartialClosure,Closed,stated,other,NB,,,,
+1513012691,Twitter,CrisisFACTS-001-Twitter-15918-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513014992,Twitter,CrisisFACTS-001-Twitter-42979-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513017974,Twitter,CrisisFACTS-001-Twitter-22728-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513030071,Twitter,CrisisFACTS-001-Twitter-757-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513030105,Twitter,CrisisFACTS-001-Twitter-49282-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513031233,Twitter,CrisisFACTS-001-Twitter-40241-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513031942,Twitter,CrisisFACTS-001-Twitter-35520-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513033045,Twitter,CrisisFACTS-001-Twitter-22925-0,road,,PartialClosure,Closed,stated,fire,,,,,
+1513034487,Twitter,CrisisFACTS-001-Twitter-32393-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513036800,News,CrisisFACTS-001-News-99-24,road,Olive Hill Road,Open,Open,stated,fire,,,,,
+1513036800,News,CrisisFACTS-001-News-103-13,road,Olive Hill Road,Closed,Closed,stated,unknown,,,,,
+1513036800,News,CrisisFACTS-001-News-103-14,shelter,,Open,,,,,,,,Recreation Center
+1513036800,News,CrisisFACTS-001-News-103-15,shelter,,Open,,,,,,,,Palomar College
+1513036800,News,CrisisFACTS-001-News-103-12,road,ALL,AreaLift,,stated,fire,,,,,
+1513036800,News,CrisisFACTS-001-News-103-18,shelter,,Open,,,,,,,,Palomar College
+1513040297,Twitter,CrisisFACTS-001-Twitter-34583-0,shelter,,Closed,,,,,,,,NewsKalyna Bostonia Rec Ctr Evacuation Center
+1513044865,Twitter,CrisisFACTS-001-Twitter-9481-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513044961,Twitter,CrisisFACTS-001-Twitter-46496-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513045656,Twitter,CrisisFACTS-001-Twitter-36525-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513047013,Twitter,CrisisFACTS-001-Twitter-8001-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513091471,Twitter,CrisisFACTS-001-Twitter-5321-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513113981,Twitter,CrisisFACTS-001-Twitter-48942-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513118433,Twitter,CrisisFACTS-001-Twitter-39821-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513118859,Twitter,CrisisFACTS-001-Twitter-33367-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513118934,Twitter,CrisisFACTS-001-Twitter-48210-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513118970,Twitter,CrisisFACTS-001-Twitter-12508-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513119600,Twitter,CrisisFACTS-001-Twitter-9280-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513123555,Twitter,CrisisFACTS-001-Twitter-6169-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513124287,Twitter,CrisisFACTS-001-Twitter-15807-0,road,Main Street,PartialClosure,Closed,stated,other,WB,,,,
+1513125048,Twitter,CrisisFACTS-001-Twitter-10338-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513125356,Twitter,CrisisFACTS-001-Twitter-23169-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513128435,Twitter,CrisisFACTS-001-Twitter-7959-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513134110,Twitter,CrisisFACTS-001-Twitter-16006-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513135254,Twitter,CrisisFACTS-001-Twitter-46394-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513135729,Twitter,CrisisFACTS-001-Twitter-30351-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513137039,Twitter,CrisisFACTS-001-Twitter-38748-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513137603,Twitter,CrisisFACTS-001-Twitter-35479-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513176733,Twitter,CrisisFACTS-001-Twitter-8192-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513180001,Twitter,CrisisFACTS-001-Twitter-30-0,road,Palomar Airport Road,PartialClosure,Closed,stated,unknown,SB,,,,
+1513180327,Twitter,CrisisFACTS-001-Twitter-26395-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513181487,Twitter,CrisisFACTS-001-Twitter-39504-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513183978,Twitter,CrisisFACTS-001-Twitter-3339-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1513184274,Twitter,CrisisFACTS-001-Twitter-5004-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1513184497,Twitter,CrisisFACTS-001-Twitter-8880-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1513194516,Twitter,CrisisFACTS-001-Twitter-28437-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513196221,Twitter,CrisisFACTS-001-Twitter-139-0,road,,Closed,Closed,stated,other,,,,,
+1513199916,Twitter,CrisisFACTS-001-Twitter-10111-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513200489,Twitter,CrisisFACTS-001-Twitter-18299-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513200558,Twitter,CrisisFACTS-001-Twitter-7260-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513201518,Twitter,CrisisFACTS-001-Twitter-22473-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513201552,Twitter,CrisisFACTS-001-Twitter-28996-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513201586,Twitter,CrisisFACTS-001-Twitter-19233-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513201870,Twitter,CrisisFACTS-001-Twitter-29084-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513202774,Twitter,CrisisFACTS-001-Twitter-17982-0,road,,Closed,Closed,stated,other,,,,,
+1513202840,Twitter,CrisisFACTS-001-Twitter-31095-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513204204,Twitter,CrisisFACTS-001-Twitter-21991-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513206143,Twitter,CrisisFACTS-001-Twitter-17034-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513207330,Twitter,CrisisFACTS-001-Twitter-16263-0,road,I-5,PartialClosure,Closed,stated,other,NB,,,,
+1513212325,Twitter,CrisisFACTS-001-Twitter-31896-0,road,Village Drive,PartialClosure,Closed,stated,other,SB,,,,
+1513213810,Twitter,CrisisFACTS-001-Twitter-18135-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513218419,Twitter,CrisisFACTS-001-Twitter-19292-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513224295,Twitter,CrisisFACTS-001-Twitter-9847-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513224326,Twitter,CrisisFACTS-001-Twitter-43700-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513224359,Twitter,CrisisFACTS-001-Twitter-27614-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513225108,Twitter,CrisisFACTS-001-Twitter-1680-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513225140,Twitter,CrisisFACTS-001-Twitter-34003-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513225203,Twitter,CrisisFACTS-001-Twitter-32960-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513267726,Twitter,CrisisFACTS-001-Twitter-42045-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513269169,Twitter,CrisisFACTS-001-Twitter-16821-0,road,,Closed,Closed,stated,other,,,,,
+1513273907,Twitter,CrisisFACTS-001-Twitter-29190-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513279340,Twitter,CrisisFACTS-001-Twitter-27900-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513282402,Twitter,CrisisFACTS-001-Twitter-16609-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513288328,Twitter,CrisisFACTS-001-Twitter-21451-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513288361,Twitter,CrisisFACTS-001-Twitter-47410-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513289736,Twitter,CrisisFACTS-001-Twitter-40057-0,road,,PartialClosure,Closed,stated,unknown,,,,,
+1513294543,Twitter,CrisisFACTS-001-Twitter-8677-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1513295885,Twitter,CrisisFACTS-001-Twitter-43848-0,road,I-15,PartialClosure,Closed,stated,other,SB,,,,
+1513296442,Twitter,CrisisFACTS-001-Twitter-16474-0,road,Main Street,PartialClosure,Closed,stated,other,SB,,,,
+1513297466,Twitter,CrisisFACTS-001-Twitter-32658-0,road,Main Street,PartialClosure,Closed,stated,other,SB,,,,
+1513297996,Twitter,CrisisFACTS-001-Twitter-49294-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513302326,Twitter,CrisisFACTS-001-Twitter-34292-0,road,Main Street,PartialClosure,Closed,stated,other,SB,,,,
+1513304716,Twitter,CrisisFACTS-001-Twitter-28077-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513308601,Twitter,CrisisFACTS-001-Twitter-12221-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513308663,Twitter,CrisisFACTS-001-Twitter-9031-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513310142,Twitter,CrisisFACTS-001-Twitter-10833-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513353296,Twitter,CrisisFACTS-001-Twitter-40111-0,road,Taylor Street,PartialClosure,Closed,stated,other,WB,,,,
+1513354881,Twitter,CrisisFACTS-001-Twitter-38202-0,road,I-15,PartialClosure,Closed,stated,other,NB,,,,
+1513376258,Twitter,CrisisFACTS-001-Twitter-48224-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513376326,Twitter,CrisisFACTS-001-Twitter-43319-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513377750,Twitter,CrisisFACTS-001-Twitter-32514-0,road,,PartialClosure,Closed,stated,other,,,,,
+1513381291,Twitter,CrisisFACTS-001-Twitter-31141-0,road,Main Street,PartialClosure,Closed,stated,other,EB,,,,
+1513381758,Twitter,CrisisFACTS-001-Twitter-24735-0,road,Main Street,PartialClosure,Closed,stated,other,EB,,,,
+1513381950,Twitter,CrisisFACTS-001-Twitter-24282-0,road,I-15,PartialClosure,Closed,stated,other,NB,,,,

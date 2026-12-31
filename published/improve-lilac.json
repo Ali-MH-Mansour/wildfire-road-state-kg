@@ -1,0 +1,387 @@
+{
+ "located": {
+  "v2": {
+   "unknown-road": 166,
+   "none": 87,
+   "segment": 21,
+   "at": 9,
+   "unresolved": 8
+  },
+  "v3": {
+   "none": 86,
+   "segment": 26,
+   "at": 13,
+   "unresolved": 10,
+   "unknown-road": 6
+  },
+  "v3G": {
+   "none": 86,
+   "segment": 26,
+   "at": 19,
+   "unknown-road": 6,
+   "unresolved": 4
+  }
+ },
+ "results": {
+  "latest v2": {
+   "tp": 225,
+   "fp": 205,
+   "fn": 66,
+   "tn": 55,
+   "precision": 0.523,
+   "recall": 0.773,
+   "specificity": 0.212,
+   "balanced_accuracy": 0.492,
+   "f1": 0.624,
+   "mcc": -0.018,
+   "timeline": {
+    "L0": ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v2": {
+   "tp": 197,
+   "fp": 0,
+   "fn": 94,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.677,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.838,
+   "f1": 0.807,
+   "mcc": 0.705,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "dirlatest v2": {
+   "tp": 225,
+   "fp": 21,
+   "fn": 66,
+   "tn": 239,
+   "precision": 0.915,
+   "recall": 0.773,
+   "specificity": 0.919,
+   "balanced_accuracy": 0.846,
+   "f1": 0.838,
+   "mcc": 0.695,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v2 +L": {
+   "tp": 197,
+   "fp": 0,
+   "fn": 94,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.677,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.838,
+   "f1": 0.807,
+   "mcc": 0.705,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmmmmmmmmmmmmmmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v2 +P": {
+   "tp": 225,
+   "fp": 0,
+   "fn": 66,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.773,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.887,
+   "f1": 0.872,
+   "mcc": 0.785,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v2 +L+P": {
+   "tp": 225,
+   "fp": 0,
+   "fn": 66,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.773,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.887,
+   "f1": 0.872,
+   "mcc": 0.785,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "latest v3": {
+   "tp": 291,
+   "fp": 222,
+   "fn": 0,
+   "tn": 38,
+   "precision": 0.567,
+   "recall": 1.0,
+   "specificity": 0.146,
+   "balanced_accuracy": 0.573,
+   "f1": 0.724,
+   "mcc": 0.288,
+   "timeline": {
+    "L0": ".ooxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v3": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "dirlatest v3": {
+   "tp": 291,
+   "fp": 40,
+   "fn": 0,
+   "tn": 220,
+   "precision": 0.879,
+   "recall": 1.0,
+   "specificity": 0.846,
+   "balanced_accuracy": 0.923,
+   "f1": 0.936,
+   "mcc": 0.862,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v3 +L": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v3 +P": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v3 +L+P": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "latest v3G": {
+   "tp": 291,
+   "fp": 222,
+   "fn": 0,
+   "tn": 38,
+   "precision": 0.567,
+   "recall": 1.0,
+   "specificity": 0.146,
+   "balanced_accuracy": 0.573,
+   "f1": 0.724,
+   "mcc": 0.288,
+   "timeline": {
+    "L0": ".ooxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L1": "...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v3G": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "dirlatest v3G": {
+   "tp": 291,
+   "fp": 40,
+   "fn": 0,
+   "tn": 220,
+   "precision": 0.879,
+   "recall": 1.0,
+   "specificity": 0.846,
+   "balanced_accuracy": 0.923,
+   "f1": 0.936,
+   "mcc": 0.862,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxoooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  "graph v3G +L": {
+   "tp": 223,
+   "fp": 0,
+   "fn": 68,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 0.766,
+   "specificity": 1.0,
+   "balanced_accuracy": 0.883,
+   "f1": 0.868,
+   "mcc": 0.779,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmooooooooooooooooooo",
+    "L4": "CCCmCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v3G +P": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  },
+  "graph v3G +L+P": {
+   "tp": 291,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260,
+   "precision": 1.0,
+   "recall": 1.0,
+   "specificity": 1.0,
+   "balanced_accuracy": 1.0,
+   "f1": 1.0,
+   "mcc": 1.0,
+   "timeline": {
+    "L0": ".ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L1": "...ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    "L2": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L3": ".........CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L4": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo",
+    "L5": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCooooooooooooooooooo"
+   }
+  }
+ }
+}

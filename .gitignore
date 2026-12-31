@@ -1,0 +1,10 @@
+__pycache__/
+cache/
+# message texts and files written by the scripts
+data/crisisfacts/
+experiments/reports-*.csv
+experiments/*.json
+experiments/*.log
+results/lilac/*
+!results/lilac/gold-annotation.csv
+figures/

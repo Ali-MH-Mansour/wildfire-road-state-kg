@@ -1,0 +1,150 @@
+@prefix em:   <http://example.org/em#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# EM: emergency road and shelter status ontology, version 2.
+# Design decisions OD01-OD06 (approved 2026-12-16):
+#   OD01  the contribution is a declarative temporal-epistemic supersession operator
+#         (em-rules.ttl, SHACL-AF), not rules hidden in code
+#   OD02  routing reads edge states from this KG with SPARQL
+#   OD03  "open because of a lift" = status Open + certainty LiftInferred + provenance
+#   OD04  the unit of status is a directed road segment; Road only for unlocalised reports
+#   OD05  OWL 2 RL is used offline to check this TBox; runtime is SHACL + SHACL-AF
+#   OD06  alignment is a light mapping file (em-align.ttl), no imports
+# The namespace is a placeholder until a persistent IRI is registered.
+
+<http://example.org/em> a owl:Ontology ;
+    owl:versionIRI <http://example.org/em/2.0> ;
+    owl:versionInfo "2.0" ;
+    rdfs:label "EM emergency status ontology" ;
+    rdfs:comment "Reports, observations of road-segment and shelter status, certainty, provenance and supersession." .
+
+# ------------------------------------------------------------------ places
+em:Place a owl:Class ; rdfs:label "place" .
+em:Road a owl:Class ; rdfs:subClassOf em:Place ; rdfs:label "road" ;
+    rdfs:comment "A named road (OSM name or route ref)." .
+em:RoadSegment a owl:Class ; rdfs:subClassOf em:Place ; rdfs:label "road segment" ;
+    rdfs:comment "One directed edge of the road graph (OSM way piece between two nodes, in one direction of travel)." .
+em:Shelter a owl:Class ; rdfs:subClassOf em:Place ; rdfs:label "shelter" .
+em:Area a owl:Class ; rdfs:subClassOf em:Place ; rdfs:label "area" ;
+    rdfs:comment "An area such as an evacuation area; membership of segments is computed geometrically." .
+[] a owl:AllDisjointClasses ; owl:members ( em:Road em:RoadSegment em:Shelter em:Area ) .
+
+em:partOfRoad a owl:ObjectProperty ; rdfs:label "part of road" ;
+    rdfs:domain em:RoadSegment ; rdfs:range em:Road .
+em:withinArea a owl:ObjectProperty ; rdfs:label "within area" ;
+    rdfs:domain em:Place ; rdfs:range em:Area .
+em:osmEdge a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "OSM edge" ;
+    rdfs:domain em:RoadSegment ; rdfs:range xsd:string ;
+    rdfs:comment "u-v-key of the directed OSM edge." .
+
+# ------------------------------------------------------------------ hazards
+em:Hazard a owl:Class ; rdfs:label "hazard" .
+em:Wildfire a owl:Class ; rdfs:subClassOf em:Hazard ; rdfs:label "wildfire" .
+em:TrafficIncident a owl:Class ; rdfs:subClassOf em:Hazard ; rdfs:label "traffic incident" ;
+    rdfs:comment "Crash, stall, debris or roadworks: closures not caused by the event." .
+em:Wildfire owl:disjointWith em:TrafficIncident .
+
+# ------------------------------------------------------------------ sources
+em:Source a owl:Class ; rdfs:label "source" .
+em:OfficialSource a owl:Class ; rdfs:subClassOf em:Source ; rdfs:label "official source" .
+em:CitizenOrMediaSource a owl:Class ; rdfs:subClassOf em:Source ; rdfs:label "citizen or media source" .
+em:OfficialSource owl:disjointWith em:CitizenOrMediaSource .
+
+# ------------------------------------------------------------------ reports (speech acts)
+em:Report a owl:Class ; rdfs:label "report" ;
+    rdfs:comment "A message in the stream (tweet, news sentence, post)." .
+em:StatusReport a owl:Class ; rdfs:subClassOf em:Report ; rdfs:label "status report" .
+em:AreaLiftReport a owl:Class ; rdfs:subClassOf em:Report ; rdfs:label "area lift report" ;
+    rdfs:comment "Lifts earlier closures caused by one hazard inside one area." .
+em:StatusReport owl:disjointWith em:AreaLiftReport .
+[] a owl:AllDisjointClasses ; owl:members ( em:Report em:Place em:Hazard em:Source ) .
+
+em:hasSource a owl:ObjectProperty ; rdfs:label "has source" ;
+    rdfs:domain em:Report ; rdfs:range em:Source .
+em:text a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "text" ;
+    rdfs:domain em:Report ; rdfs:range xsd:string .
+em:liftsClosuresOf a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "lifts closures of" ;
+    rdfs:domain em:AreaLiftReport ; rdfs:range em:Hazard .
+em:liftArea a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "lift area" ;
+    rdfs:domain em:AreaLiftReport ; rdfs:range em:Area .
+
+# ------------------------------------------------------------------ observations (world-state claims)
+em:Observation a owl:Class ; rdfs:label "observation" ;
+    rdfs:comment "One status claim about one place, asserted by a report or derived by a rule." .
+em:RoadObservation a owl:Class ; rdfs:subClassOf em:Observation ; rdfs:label "road observation" .
+em:ShelterObservation a owl:Class ; rdfs:subClassOf em:Observation ; rdfs:label "shelter observation" .
+em:RoadObservation owl:disjointWith em:ShelterObservation .
+em:Observation owl:disjointWith em:Report .
+
+em:hasObservation a owl:ObjectProperty ; rdfs:label "has observation" ;
+    rdfs:domain em:Report ; rdfs:range em:Observation .
+em:about a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "about" ;
+    rdfs:domain em:Observation ; rdfs:range em:Place ;
+    rdfs:comment "A RoadSegment when localised, else the Road; a Shelter for shelter observations." .
+em:status a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "status" ;
+    rdfs:domain em:Observation ; rdfs:range em:Status .
+em:certainty a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "certainty" ;
+    rdfs:domain em:Observation ; rdfs:range em:CertaintyLevel .
+em:hasCause a owl:ObjectProperty ; rdfs:label "has cause" ;
+    rdfs:domain em:Observation ; rdfs:range em:Hazard .
+em:direction a owl:ObjectProperty , owl:FunctionalProperty ; rdfs:label "direction" ;
+    rdfs:domain em:RoadObservation ; rdfs:range em:Direction ;
+    rdfs:comment "Direction stated in the text; the segment itself is already directed." .
+em:derivedFrom a owl:ObjectProperty ; rdfs:label "derived from" ;
+    rdfs:domain em:Observation ; rdfs:range em:Report .
+
+# time: dateTime for people, epoch seconds for rule arithmetic; no domain, because
+# observations and area-lift reports both carry a time
+em:reportedAt a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "reported at" ;
+    rdfs:range xsd:dateTime .
+em:t a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "time (epoch s)" ;
+    rdfs:range xsd:integer .
+em:intervalEnd a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "report interval end (epoch s)" ;
+    rdfs:range xsd:integer ;
+    rdfs:comment "Equals em:t for minute-precise sources; the end of the local day for date-only sources." .
+em:lastConfirmed a owl:DatatypeProperty ; rdfs:label "last confirmed (epoch s)" ;
+    rdfs:domain em:Observation ; rdfs:range xsd:integer .
+em:validUntil a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "valid until (epoch s)" ;
+    rdfs:domain em:Observation ; rdfs:range xsd:integer ;
+    rdfs:comment "Derived by em-rules.ttl: time of the earliest superseding observation, or a TTL." .
+em:directlySupersedes a owl:ObjectProperty ; rdfs:subPropertyOf em:supersedes ; rdfs:label "directly supersedes" ;
+    rdfs:domain em:Observation ; rdfs:range em:Observation ;
+    rdfs:comment "Written by the supersession operator (em-rules.ttl); not transitive. Certainty safety is stated for this relation." .
+em:supersedes a owl:ObjectProperty , owl:TransitiveProperty ; rdfs:label "supersedes" ;
+    rdfs:domain em:Observation ; rdfs:range em:Observation .
+
+# ------------------------------------------------------------------ value sets
+em:Status a owl:Class ; rdfs:label "status" .
+em:RoadStatus a owl:Class ; rdfs:subClassOf em:Status ; rdfs:label "road status" .
+em:ShelterStatus a owl:Class ; rdfs:subClassOf em:Status ; rdfs:label "shelter status" .
+em:EpistemicStatus a owl:Class ; rdfs:subClassOf em:Status ; rdfs:label "epistemic status" ;
+    rdfs:comment "Applies to roads and shelters alike." .
+[] a owl:AllDisjointClasses ; owl:members ( em:RoadStatus em:ShelterStatus em:EpistemicStatus ) .
+
+em:Open a em:RoadStatus ; rdfs:label "open" .
+em:Closed a em:RoadStatus ; rdfs:label "closed" .
+em:PartialClosure a em:RoadStatus ; rdfs:label "partial closure" ;
+    rdfs:comment "Passable with reduced capacity (lanes closed) in the stated direction." .
+em:ShelterOpen a em:ShelterStatus ; rdfs:label "shelter open" .
+em:ShelterClosed a em:ShelterStatus ; rdfs:label "shelter closed" .
+em:ShelterFull a em:ShelterStatus ; rdfs:label "shelter full" ;
+    rdfs:comment "Open, not accepting new evacuees: not a destination; expires after 24 h." .
+em:Uncertain a em:EpistemicStatus ; rdfs:label "uncertain" ;
+    rdfs:comment "Hedged report or expired Full; neither confirms nor removes the place." .
+[] a owl:AllDifferent ; owl:distinctMembers
+    ( em:Open em:Closed em:PartialClosure em:ShelterOpen em:ShelterClosed em:ShelterFull em:Uncertain ) .
+
+em:CertaintyLevel a owl:Class ; rdfs:label "certainty level" .
+em:rank a owl:DatatypeProperty , owl:FunctionalProperty ; rdfs:label "rank" ;
+    rdfs:domain em:CertaintyLevel ; rdfs:range xsd:integer .
+em:Stated a em:CertaintyLevel ; rdfs:label "stated" ; em:rank 2 .
+em:Inferred a em:CertaintyLevel ; rdfs:label "inferred by the annotator or extractor" ; em:rank 1 .
+em:LiftInferred a em:CertaintyLevel ; rdfs:label "inferred from an area lift" ; em:rank 1 .
+em:Hedged a em:CertaintyLevel ; rdfs:label "hedged" ; em:rank 0 .
+[] a owl:AllDifferent ; owl:distinctMembers ( em:Stated em:Inferred em:LiftInferred em:Hedged ) .
+
+em:Direction a owl:Class ; rdfs:label "direction" ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( em:NB em:SB em:EB em:WB em:Both ) ] .
+[] a owl:AllDifferent ; owl:distinctMembers ( em:NB em:SB em:EB em:WB em:Both ) .
